@@ -1,0 +1,13 @@
+test_checkpoint_hash_and_metadata (__main__.InstrumentationTests.test_checkpoint_hash_and_metadata) ... ok
+test_exception_restores_module_binding (__main__.InstrumentationTests.test_exception_restores_module_binding) ... ok
+test_existing_callback_forwarded (__main__.InstrumentationTests.test_existing_callback_forwarded) ... ok
+test_failed_result_recorded_without_mutating_it (__main__.InstrumentationTests.test_failed_result_recorded_without_mutating_it) ... ok
+test_observation_no_extra_evaluations_or_changed_settings (__main__.InstrumentationTests.test_observation_no_extra_evaluations_or_changed_settings) ... ok
+test_recover_distinguishes_incumbent_from_batch_loss (__main__.InstrumentationTests.test_recover_distinguishes_incumbent_from_batch_loss) ... ok
+test_saved_bo_evaluation_accounting (__main__.InstrumentationTests.test_saved_bo_evaluation_accounting) ... ok
+test_warning_capture_does_not_suppress_original (__main__.InstrumentationTests.test_warning_capture_does_not_suppress_original) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.046s
+
+OK

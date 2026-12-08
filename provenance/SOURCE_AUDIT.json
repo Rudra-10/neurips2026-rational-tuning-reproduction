@@ -1,0 +1,163 @@
+[
+  {
+    "file": "reproduction/auc.py",
+    "origin": "independently authored",
+    "details": "Independent exact linear-segment integral of the authors' metric convention; mathematical/methodological reuse.",
+    "sha256": "6f6b3aaa580536f6d89f13e8b42e7a31b863b564550186571abb60ca309a3b8f",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "reproduction/cache.py",
+    "origin": "independently authored",
+    "details": "Independent cache/schema interoperability, restricted loading and balanced selection.",
+    "sha256": "387de91f858fc8821cf4348c4e27c020886e46b10ed9e2f12ae88a52eaf7c406",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "reproduction/instrumentation.py",
+    "origin": "independently authored",
+    "details": "Independent non-invasive wrapper around module-local minimize; no SciPy optimizer implementation copied.",
+    "sha256": "866dc73868346d3972b491be59ab5e4b963a6c2c48ed2497d512cf2658e2453d",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "reproduction/offline_pilot.py",
+    "origin": "independently authored",
+    "details": "Independent test/validation or orchestration code; external API/schema use only.",
+    "sha256": "28425355b42b77ac5c6872fcc3dccf235e858f059d02e38d49351888c11614ba",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "reproduction/run.py",
+    "origin": "independently authored",
+    "details": "Independent implementation of reconstructed paper/notebook protocol; methodological adaptation, external RT/Niagara/HEBO APIs. No upstream optimizer implementation embedded.",
+    "sha256": "e31620581970508453dbed766ade81c5e13a298c54e64b9bf43941c168a32b36",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "reproduction/test_auc.py",
+    "origin": "independently authored",
+    "details": "Independent test/validation or orchestration code; external API/schema use only.",
+    "sha256": "6f4cd02b28665f4cc677da5154c17831572ad0bfb934281253ace8172082984b",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "reproduction/test_instrumentation.py",
+    "origin": "independently authored",
+    "details": "Independent test/validation or orchestration code; external API/schema use only.",
+    "sha256": "ac0140bbb4edb3dc0266e3363a9bf4830d87c9b4ab02c59e1f61892eaee1e66c",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "reproduction/test_reconstruction.py",
+    "origin": "independently authored",
+    "details": "Independent test/validation or orchestration code; external API/schema use only.",
+    "sha256": "4c39e9591a1b80e18659aa10cad435e1775f76f63e72a974f4f5b2c64834f477",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "scripts/check_upstream.py",
+    "origin": "independently authored",
+    "details": "Independent test/validation or orchestration code; external API/schema use only.",
+    "sha256": "41b10097ab618fbe1d306ed973e1e77849f406a1127babdc0804bfadc6a0c75e",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "scripts/hebo_sensitivity.py",
+    "origin": "independently authored",
+    "details": "Independent driver adapting the reconstructed HEBO protocol; no HEBO internals vendored.",
+    "sha256": "9d76a367dcb4b214da462835287873afbd47518a761339d54ef4dfaf2d4eb516",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "scripts/publication_checks.py",
+    "origin": "independently authored",
+    "details": "Independent test/validation or orchestration code; external API/schema use only.",
+    "sha256": "1bf58168d8a101e42b484c11d4f4f8d5b877e870fccf2833cc60d1858e064835",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "scripts/recalculate_auc.py",
+    "origin": "independently authored",
+    "details": "Independent test/validation or orchestration code; external API/schema use only.",
+    "sha256": "39a4e506a4feb8bd78f06519853d249c26f430183d747d25a30925ee24f732fc",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "scripts/release_audit.py",
+    "origin": "independently authored",
+    "details": "Independent publication audit utility, added 2026-12-08.",
+    "sha256": "70544011182714c6279a8087267182a8d6f3f2bf855ac9e735e8ec6f00ed45e4",
+    "matches_previous_manifest": null
+  },
+  {
+    "file": "scripts/upper_bound.py",
+    "origin": "independently authored",
+    "details": "Independent adapter; AST-loads two upstream author functions at runtime, which remain external and outside MIT.",
+    "sha256": "bc767f91b88b93c6073879e612ffdcebb95dc879060f839490d7d22289b81b70",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "scripts/validate_publication.py",
+    "origin": "independently authored",
+    "details": "Independent test/validation or orchestration code; external API/schema use only.",
+    "sha256": "96204245e4dd14f4182536bf47ba613dc01b8cd1a51e3a66583eff8e9ef07d64",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "provenance/executed_independent_sources/auc.py.txt",
+    "origin": "independently authored historical source",
+    "details": "Archived reconstruction implementation; protocol/API adaptation where applicable. Preserved unchanged, not a current entry point.",
+    "sha256": "6f6b3aaa580536f6d89f13e8b42e7a31b863b564550186571abb60ca309a3b8f",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "provenance/executed_independent_sources/cache.py.txt",
+    "origin": "independently authored historical source",
+    "details": "Archived reconstruction implementation; protocol/API adaptation where applicable. Preserved unchanged, not a current entry point.",
+    "sha256": "7f2e721372fe53cb8599d2f4f3af44eab87a643cdbac04394825584408debe5f",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "provenance/executed_independent_sources/instrumentation.py.txt",
+    "origin": "independently authored historical source",
+    "details": "Archived reconstruction implementation; protocol/API adaptation where applicable. Preserved unchanged, not a current entry point.",
+    "sha256": "866dc73868346d3972b491be59ab5e4b963a6c2c48ed2497d512cf2658e2453d",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "provenance/executed_independent_sources/offline_pilot.py.txt",
+    "origin": "independently authored historical source",
+    "details": "Archived reconstruction implementation; protocol/API adaptation where applicable. Preserved unchanged, not a current entry point.",
+    "sha256": "133fde775e26662d67bd0a6ad4d6bae899881ece3e36c37b16ceb123edfe0feb",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "provenance/executed_independent_sources/run.py.txt",
+    "origin": "independently authored historical source",
+    "details": "Archived reconstruction implementation; protocol/API adaptation where applicable. Preserved unchanged, not a current entry point.",
+    "sha256": "10b7a2054a693bd767849ccec74e17b67c8d054b6bb3bafa52e883cef098859c",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "provenance/executed_independent_sources/sensitivity_continuation.py.txt",
+    "origin": "independently authored historical source",
+    "details": "Archived reconstruction implementation; protocol/API adaptation where applicable. Preserved unchanged, not a current entry point.",
+    "sha256": "06f29e23b28fb5f2de03bb57f0e88b379c9bc8b54a1cb8d5eb2b3fe562134334",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "provenance/executed_independent_sources/sensitivity_experiment.py.txt",
+    "origin": "independently authored historical source",
+    "details": "Archived reconstruction implementation; protocol/API adaptation where applicable. Preserved unchanged, not a current entry point.",
+    "sha256": "51d94a79f005b3f68e79168561fb4ee91172cbb7d768e5590f6b49ac0069ef9a",
+    "matches_previous_manifest": true
+  },
+  {
+    "file": "provenance/executed_independent_sources/sensitivity_precision_diagnostic.py.txt",
+    "origin": "independently authored historical source",
+    "details": "Archived reconstruction implementation; protocol/API adaptation where applicable. Preserved unchanged, not a current entry point.",
+    "sha256": "a2c3203facca2467e76cdb6d993eb73a1d4657a85d6765e533d84e01043d583c",
+    "matches_previous_manifest": true
+  }
+]

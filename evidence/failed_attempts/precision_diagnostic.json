@@ -1,0 +1,48 @@
+{
+  "cause": "JSON reload changes numpy.float64 bounds to Python float; HEBO torch.tensor then infers float32 rather than float64",
+  "python_float_bounds": {
+    "dtype": "torch.float32",
+    "thresholds": [
+      [
+        0.30690354108810425
+      ],
+      [
+        0.32219526171684265
+      ],
+      [
+        0.32996734976768494
+      ],
+      [
+        0.3145575225353241
+      ]
+    ]
+  },
+  "numpy_float64_bounds": {
+    "dtype": "torch.float64",
+    "thresholds": [
+      [
+        0.3069035433042882
+      ],
+      [
+        0.3221952451359009
+      ],
+      [
+        0.32996734119340415
+      ],
+      [
+        0.3145575129425978
+      ]
+    ]
+  },
+  "corrected_initialization_exact": true,
+  "failed_attempt_matches_float32": true,
+  "first_batch_training_routing_masks_equal": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "first_batch_loss_and_metrics_equal": true,
+  "objective_evaluations_in_this_diagnosis": 0,
+  "loss_reuse_justification": "Identical training routes, labels and mean costs imply identical deterministic loss; four cached values can be reused at corrected proposals without another score call."
+}

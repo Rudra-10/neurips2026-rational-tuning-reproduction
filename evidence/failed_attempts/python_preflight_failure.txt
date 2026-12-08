@@ -1,0 +1,40 @@
+RECONSTRUCTED PILOT — PREFLIGHT BLOCKED; NOT A TABLE 8 VERIFICATION
+Date: 2026-12-06
+Authorized scope: existing .venv, Python 3.11.9; MedMCQA 1B->3B only.
+
+Commands attempted (PowerShell, repository root):
+Get-Item .venv/Scripts/python.exe
+& .venv/Scripts/python.exe -c "import sys,importlib.metadata as m; print(sys.version); print(sys.prefix); print('\n'.join(sorted(d.metadata['Name']+'=='+d.version for d in m.distributions())))"
+Get-Content reproduction/requirements.txt
+Get-Content reproduction/run.py
+Get-Content .venv/pyvenv.cfg
+Get-ChildItem <USER_HOME>/AppData/Local/Programs/Python -ErrorAction SilentlyContinue | Select-Object FullName
+Get-ChildItem <USER_HOME>/AppData/Roaming/uv/python -ErrorAction SilentlyContinue | Select-Object Name
+Get-ChildItem .venv/Lib/site-packages -Filter '*.dist-info' | Select-Object -ExpandProperty Name
+git status --short
+
+Interpreter result:
+No Python at '"<USER_HOME>\AppData\Local\Programs\Python\Python311\python.exe'
+
+.venv/pyvenv.cfg identifies version 3.11.9 and the missing base executable above.
+The venv launcher exists but cannot start. Other inspected uv installations are
+Python 3.10 and 3.12; neither was substituted for the required interpreter.
+
+Package metadata directories observed, not runtime-verified versions:
+pip-24.0.dist-info
+setuptools-65.5.0.dist-info
+
+Dependency compatibility: not resolved; required interpreter unavailable.
+Dependencies installed: none.
+Pending numerical tests: not run, not marked passed or failed.
+Optimization: not launched.
+RT AUC / BO AUC: unavailable.
+Pilot runtime / peak memory: unavailable; no pilot process ran.
+Seed intended: 20261205; existing prepared/medmcqa_subset.json contains the
+previously generated 27 row indices. No new selection or optimization occurred.
+Research implementation and caches: unchanged.
+HF Jobs / paid APIs / cloud compute: not used.
+
+Next prerequisite: restore the referenced Python 3.11.9 base installation or
+obtain explicit authorization for a different environment strategy. No repair,
+interpreter installation or venv recreation was attempted.

@@ -1,0 +1,11 @@
+# Reconstructed dependency set. Prefer requirements.lock.txt for the recorded Windows Python 3.11 environment.
+numpy<2
+scipy
+statsmodels
+pandas<2
+tqdm
+scikit-learn
+torch
+HEBO==0.3.6
+git+https://github.com/mzelling/niagara.git@8f7299a5aa9e4af44feaf780356b24c304011abc
+# No datasets download, notebook, plotting, API client initialization or GPU required.

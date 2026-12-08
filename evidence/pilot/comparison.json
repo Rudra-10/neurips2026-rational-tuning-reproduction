@@ -1,0 +1,244 @@
+{
+  "comparison_source_sha256": "54b1060a3500fad39472b1c898a7c93872f2f90fa4b59b60e0537295294188da",
+  "new_status": "pilot_complete",
+  "resources": {
+    "wall_seconds": 609.0478008000064,
+    "cpu_seconds": 408.921875,
+    "peak_working_set_bytes": 501334016
+  },
+  "comparisons": {
+    "subset_indices": {
+      "exact_match": true,
+      "max_absolute_difference": 0
+    },
+    "cost_sensitivities": {
+      "exact_match": true,
+      "max_absolute_difference": 0.0
+    },
+    "train_costs": {
+      "exact_match": true,
+      "max_absolute_difference": 0.0
+    },
+    "test_costs": {
+      "exact_match": true,
+      "max_absolute_difference": 0.0
+    },
+    "thresholds": {
+      "exact_match": true,
+      "max_absolute_difference": 0.0
+    },
+    "points": {
+      "exact_match": true,
+      "max_absolute_difference": 0.0
+    },
+    "rt_profile_loss": {
+      "exact_match": true,
+      "max_absolute_difference": 0.0
+    },
+    "bo_proposals_losses_incumbents_seeds_stops": {
+      "exact_match": true,
+      "max_absolute_difference": 0
+    }
+  },
+  "original_files_unchanged": true,
+  "historical_outputs_unchanged": true,
+  "rt": {
+    "solves": 18,
+    "successes": 18,
+    "statuses": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "messages": [
+      "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+    ],
+    "iterations": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      4
+    ],
+    "function_evaluations": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      84
+    ],
+    "bounds": [
+      [
+        0.3068309388667273,
+        0.33706398593837894
+      ]
+    ],
+    "defaults": {
+      "bounds": null,
+      "disp": null,
+      "maxcor": 10,
+      "ftol": 2.220446049250313e-09,
+      "gtol": 1e-05,
+      "eps": 1e-08,
+      "maxfun": 15000,
+      "maxiter": 15000,
+      "iprint": -1,
+      "maxls": 20,
+      "finite_diff_rel_step": null
+    },
+    "last_fitted_cost": 16.889648111428578,
+    "objective_replays": 152,
+    "max_objective_replay_error": 0.0,
+    "recorded_calls_equal_nfev": true,
+    "start_parameters_valid": true
+  },
+  "auc_interval": [
+    17.478635199999992,
+    32.49578319999999
+  ],
+  "auc": {
+    "rt": {
+      "previous": 0.5703443820224718,
+      "new": 0.5703443820224718,
+      "difference": 0.0
+    },
+    "bo": {
+      "previous": 0.5708112359550561,
+      "new": 0.5708112359550561,
+      "difference": 0.0
+    }
+  },
+  "same_auc_interval": true,
+  "bo": {
+    "solves": 18,
+    "evaluations": 160,
+    "batches_per_sensitivity": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      2,
+      2,
+      2,
+      3,
+      3,
+      2,
+      2,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "first_stopping_condition_is_final": true,
+    "termination_reasons": [
+      "incumbent_change_below_tolerance",
+      "incumbent_change_below_tolerance",
+      "incumbent_change_below_tolerance",
+      "incumbent_change_below_tolerance",
+      "incumbent_change_below_tolerance",
+      "incumbent_change_below_tolerance",
+      "incumbent_change_below_tolerance",
+      "incumbent_change_below_tolerance",
+      "incumbent_change_below_tolerance",
+      "incumbent_change_below_tolerance",
+      "incumbent_change_below_tolerance",
+      "incumbent_change_below_tolerance",
+      "incumbent_change_below_tolerance",
+      "incumbent_change_below_tolerance",
+      "incumbent_change_below_tolerance",
+      "incumbent_change_below_tolerance",
+      "incumbent_change_below_tolerance",
+      "incumbent_change_below_tolerance"
+    ],
+    "same_bounds_as_rt": true,
+    "max_objective_identity_error": 0.0
+  },
+  "warnings": {
+    "medmcqa_0_1_bo_warnings.jsonl": [],
+    "medmcqa_0_1_rt_warnings.jsonl": [],
+    "medmcqa_calibration_warnings.jsonl": [],
+    "medmcqa_fit_warnings.jsonl": [
+      {
+        "category": "RuntimeWarning",
+        "message": "divide by zero encountered in scalar divide",
+        "filename": "<SOURCE_WORKSPACE>\\.venv\\Lib\\site-packages\\scipy\\stats\\_continuous_distns.py",
+        "lineno": 817
+      },
+      {
+        "category": "RuntimeWarning",
+        "message": "invalid value encountered in scalar add",
+        "filename": "<SOURCE_WORKSPACE>\\.venv\\Lib\\site-packages\\scipy\\stats\\_continuous_distns.py",
+        "lineno": 639
+      },
+      {
+        "category": "RuntimeWarning",
+        "message": "invalid value encountered in scalar add",
+        "filename": "<SOURCE_WORKSPACE>\\.venv\\Lib\\site-packages\\scipy\\stats\\_continuous_distns.py",
+        "lineno": 640
+      }
+    ]
+  },
+  "numerical_noninterference_supported": true,
+  "limitation": "Original RT inner trajectories/statuses were not recorded; only final RT outputs and complete BO histories can be compared historically."
+}

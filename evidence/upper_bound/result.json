@@ -1,0 +1,53 @@
+{
+  "status": "validated_training_only_upper_bound_diagnostic",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "scope": "MedMCQA [0,1], saved 27 training rows; no optimizer, GP, RT fit or held-out evaluation",
+  "lambda": 1e-10,
+  "objective": "1-training_correctness + lambda*training_mean_cost",
+  "new_author_replay_score_calls": 1,
+  "input_sha256": {
+    "reproduction\\outputs\\sensitivity_results_20261207_003918\\controlled_continuation\\configuration.json": "53568a212f1ec1afe6eec56604e0c562a83cc39ea5db7fc1c563b76501a18f56",
+    "reproduction\\outputs\\sensitivity_results_20261207_003918\\controlled_continuation\\result.json": "103d286ffbbb0fc70b2338dbc5f9d722e5177bf67bf8ddbafeb6f560492ab04e",
+    "reproduction\\outputs\\sensitivity_results_20261207_003918\\controlled_continuation\\known-lambda-zero-reference.json": "a0f301e302d3c683d88f0ffd0f5e152d12de5ed7a6cd1c1abb272cb31dc834c6",
+    "reproduction\\outputs\\instrumented_pilot_20261206_234818\\run\\medmcqa_calibrated_arrays.npz": "28749910d24529431dd7e66fac5d3b0dfb819a223deb46038d2f1e733cbc1aa8",
+    "experiments\\optimize_cascade.py": "3eb995bf27941058d7ab4fbed8f679c9686ead86f9560a21979cab9943481f44"
+  },
+  "upper": {
+    "threshold": 0.33706398593837894,
+    "display_threshold": 0.337064,
+    "feasible": true,
+    "correct_count": 14,
+    "deferred_count": 24,
+    "mean_cost": 30.711934156378593,
+    "loss": 0.4814814845526749
+  },
+  "known": {
+    "threshold": 0.3369306663505819,
+    "display_threshold": 0.336931,
+    "feasible": true,
+    "correct_count": 14,
+    "deferred_count": 24,
+    "mean_cost": 30.711934156378593,
+    "loss": 0.4814814845526749
+  },
+  "hebo_best": {
+    "threshold": 0.3069035433042882,
+    "feasible": true,
+    "correct_count": 10,
+    "deferred_count": 1,
+    "loss": 0.6296296313157751
+  },
+  "upper_and_known_routes_identical": true,
+  "upper_vs_hebo_routing_changes": 23,
+  "loss_improvement_over_hebo": 0.14814814676310017,
+  "endpoint_inclusive_initialization_exposes_better_training_region": true,
+  "rounding": {
+    "literal_upper_minus_saved_bound": 1.4061621034233696e-08,
+    "literal_upper_is_slightly_outside_exact_bound": true,
+    "rounded_upper_has_identical_training_routes": true,
+    "rounded_known_has_identical_training_routes": true,
+    "policy": "Score the exact saved bound, not the rounded out-of-domain display value."
+  },
+  "remaining_uncertainty": "No HEBO initialization variant or held-out evaluation was run; later BO behavior, global optimality and generalization are unknown.",
+  "inputs_unchanged": true
+}

@@ -1,0 +1,54 @@
+{
+  "python": "3.11.9",
+  "scope": "unit tests, CLI help and saved aggregate replay only; no optimization or installation",
+  "checks": {
+    "publication-tests.log": {
+      "returncode": 0,
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "reproduction",
+        "-p",
+        "test_*.py",
+        "-v"
+      ]
+    },
+    "evidence-replay.log": {
+      "returncode": 0,
+      "command": [
+        "python",
+        "scripts/recalculate_auc.py"
+      ]
+    },
+    "runner-help.txt": {
+      "returncode": 0,
+      "command": [
+        "python",
+        "reproduction/run.py",
+        "--help"
+      ]
+    },
+    "sensitivity-help.txt": {
+      "returncode": 0,
+      "command": [
+        "python",
+        "scripts/hebo_sensitivity.py",
+        "--help"
+      ]
+    },
+    "upper-bound-help.txt": {
+      "returncode": 0,
+      "command": [
+        "python",
+        "scripts/upper_bound.py",
+        "--help"
+      ]
+    }
+  },
+  "test_total": 25,
+  "test_skipped": 1,
+  "test_passed": 24
+}

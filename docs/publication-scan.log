@@ -1,0 +1,5 @@
+{
+  "files_scanned": 79,
+  "findings": [],
+  "limitations": "Pattern-based scan is not a guarantee against every possible secret. External URLs are references, not fetched. Licensing gates are separate."
+}

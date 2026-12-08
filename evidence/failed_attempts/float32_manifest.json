@@ -1,0 +1,16 @@
+{
+  "status": "failed",
+  "scope": "one MedMCQA [0,1], lambda=1e-10, training only",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "experiment_sha256": "c9e60b66ed4f948b5bcae8e319dab48d73a9825fc9fb963a74578a60133d0714",
+  "no_network": true,
+  "optimizer_evaluations": 4,
+  "author_commit": "0d9c8610de48960420ec2352855555a8c1e2c52f",
+  "error": "ValueError('Original batch 1 did not reproduce exactly; no further batches allowed')",
+  "wall_seconds": 97.03213420003885,
+  "cpu_seconds": 36.015625,
+  "peak_working_set_bytes": 433512448,
+  "historical_outputs_unchanged": true,
+  "original_research_files_unchanged": true
+}

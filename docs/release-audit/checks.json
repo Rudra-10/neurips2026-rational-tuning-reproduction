@@ -1,0 +1,50 @@
+{
+  "python": "3.11.9",
+  "checks": {
+    "tests": {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "reproduction",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0
+    },
+    "auc": {
+      "command": [
+        "python",
+        "scripts/recalculate_auc.py"
+      ],
+      "exit_code": 0
+    },
+    "runner-help": {
+      "command": [
+        "python",
+        "reproduction/run.py",
+        "--help"
+      ],
+      "exit_code": 0
+    },
+    "sensitivity-help": {
+      "command": [
+        "python",
+        "scripts/hebo_sensitivity.py",
+        "--help"
+      ],
+      "exit_code": 0
+    },
+    "upper-bound-help": {
+      "command": [
+        "python",
+        "scripts/upper_bound.py",
+        "--help"
+      ],
+      "exit_code": 0
+    }
+  }
+}

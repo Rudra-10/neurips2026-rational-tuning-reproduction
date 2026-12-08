@@ -1,0 +1,90 @@
+{
+  "scope": "saved training artifacts only; no optimization or held-out data",
+  "bounds": [
+    0.3068309388667273,
+    0.33706398593837894
+  ],
+  "candidate_range": [
+    0.30689980302443437,
+    0.32996734119340415
+  ],
+  "all_candidates_feasible": true,
+  "unique_candidate_thresholds": 20,
+  "unique_training_confidences": 27,
+  "training_confidence_count": 27,
+  "confidence_range": [
+    0.3058309388667273,
+    0.33806398593837894
+  ],
+  "unique_routing_patterns": 2,
+  "routing_groups": [
+    {
+      "group": 1,
+      "candidate_count": 19,
+      "correct_count": 10,
+      "deferred_count": 1
+    },
+    {
+      "group": 2,
+      "candidate_count": 1,
+      "correct_count": 10,
+      "deferred_count": 3
+    }
+  ],
+  "observed_loss_range": [
+    0.6296296313157751,
+    0.629629631436214
+  ],
+  "observed_loss_std": 2.6249045578129016e-11,
+  "float32_raw_losses_distinct": 1,
+  "known": {
+    "threshold": 0.3369306663505819,
+    "fraction_of_search_interval": 0.995590269565582,
+    "feasible": true,
+    "correct_count": 14,
+    "deferred_count": 24,
+    "mean_cost": 30.711934156378593,
+    "loss": 0.4814814845526749,
+    "routing_cell_left_inclusive": 0.3367429961738726,
+    "routing_cell_right_exclusive": 0.3375517459477242,
+    "cell_search_overlap": [
+      0.3367429961738726,
+      0.33706398593837894
+    ],
+    "cell_fraction_of_search_interval": 0.010617182044059347,
+    "upper_bound_has_same_routing": true
+  },
+  "per_batch_range": [
+    {
+      "batch": 1,
+      "min": 0.3069035433042882,
+      "max": 0.32996734119340415
+    },
+    {
+      "batch": 2,
+      "min": 0.30689980302443437,
+      "max": 0.3167372555791356
+    },
+    {
+      "batch": 3,
+      "min": 0.3098863792473489,
+      "max": 0.320274007349601
+    },
+    {
+      "batch": 4,
+      "min": 0.3127967401104896,
+      "max": 0.3211763281705325
+    },
+    {
+      "batch": 5,
+      "min": 0.3177554728996021,
+      "max": 0.3217732032982279
+    }
+  ],
+  "all_20_saved_objectives_exactly_reproduced": true,
+  "source_hashes": {
+    "reproduction\\outputs\\instrumented_pilot_20261206_234818\\run\\medmcqa_calibrated_arrays.npz": "28749910d24529431dd7e66fac5d3b0dfb819a223deb46038d2f1e733cbc1aa8",
+    "reproduction\\outputs\\sensitivity_results_20261207_003918\\controlled_continuation\\history.json": "79526b715ffeeca667c33581790a6cd7ae5edacc41be4841e6ea96da39585dbc",
+    "reproduction\\outputs\\sensitivity_results_20261207_003918\\controlled_continuation\\configuration.json": "53568a212f1ec1afe6eec56604e0c562a83cc39ea5db7fc1c563b76501a18f56"
+  }
+}

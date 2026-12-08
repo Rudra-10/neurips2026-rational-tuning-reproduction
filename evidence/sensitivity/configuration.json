@@ -1,0 +1,85 @@
+{
+  "benchmark": "medmcqa",
+  "cascade": [
+    0,
+    1
+  ],
+  "lambda": 1e-10,
+  "indices": [
+    0,
+    5,
+    16,
+    37,
+    44,
+    54,
+    63,
+    64,
+    72,
+    76,
+    83,
+    99,
+    110,
+    112,
+    114,
+    123,
+    136,
+    145,
+    160,
+    199,
+    200,
+    202,
+    232,
+    234,
+    258,
+    264,
+    282
+  ],
+  "source_base_seed": 20261205,
+  "hebo_seed": 128162716,
+  "costs": [
+    16.259259259259256,
+    16.259259259259256,
+    32.71851851851852,
+    146.33333333333334,
+    487.77777777777777
+  ],
+  "bounds": [
+    [
+      0.3068309388667273,
+      0.33706398593837894
+    ]
+  ],
+  "batch_size": 4,
+  "batches": 5,
+  "model_name": "gp",
+  "rand_sample": 2,
+  "model_config": {
+    "lr": 0.01,
+    "num_epochs": 100,
+    "verbose": false,
+    "noise_lb": 0.0008,
+    "pred_likeli": false
+  },
+  "source_input_sha256": {
+    "medmcqa_calibrated_arrays.npz": "28749910d24529431dd7e66fac5d3b0dfb819a223deb46038d2f1e733cbc1aa8",
+    "medmcqa_subset.json": "77ea14f2c348f37e171fabc03624945dfceac1f3de8343f28a4a3047595ead3e",
+    "medmcqa_calibrators.pkl": "a8d079932e476200aa464eeee6238fd9885253a5414b69821b7936666e3089ff",
+    "medmcqa_calibration.json": "1a24891d76d46e0c954bfc743fba254159feabb06b26a425ecb6898fa00ab28a",
+    "medmcqa_cascade_0_1.json": "70c4fa10da3dfbe08a6321e942d45d674f8c4ce1dd8b11a139656f9343d75672",
+    "manifest.json": "48ee9236f954075cda0a48671a46d27ac429456bcdf5b0ad7da063c3b265931f"
+  },
+  "objective": "1 - empirical_training_correctness + lambda * unchanged_training_mean_cost",
+  "only_change": "replace incumbent-plateau early exit with exactly five batches",
+  "precision_restore": "numpy.float64 bound types as in primary pilot",
+  "recovery": "reuse four prior losses after exact training-route equivalence check; only 16 new score calls",
+  "prior_attempt_manifest_sha256": "327e7d977af4a2ae436dca6fc23b51e2a25be1505d456fb3f626facc1b0618bc",
+  "old_tolerance_for_diagnostics_only": 1e-05,
+  "held_out_data_used": false,
+  "rt_fit_or_optimization": false,
+  "environment": {
+    "PYTHONHASHSEED": "20261205",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  }
+}

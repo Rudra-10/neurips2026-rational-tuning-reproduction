@@ -1,0 +1,17 @@
+test_clipped_linear_segment (__main__.LinearIntegration.test_clipped_linear_segment) ... ok
+test_conflicting_duplicates_rejected (__main__.LinearIntegration.test_conflicting_duplicates_rejected) ... ok
+test_correctness_endpoints (__main__.LinearIntegration.test_correctness_endpoints) ... ok
+test_degenerate_curves (__main__.LinearIntegration.test_degenerate_curves) ... ok
+test_disjoint_and_touching_bounds (__main__.LinearIntegration.test_disjoint_and_touching_bounds) ... ok
+test_interior_knots (__main__.LinearIntegration.test_interior_knots) ... ok
+test_invalid_intervals (__main__.LinearIntegration.test_invalid_intervals) ... ok
+test_invalid_values_and_shapes (__main__.LinearIntegration.test_invalid_values_and_shapes) ... ok
+test_near_duplicates_not_merged (__main__.LinearIntegration.test_near_duplicates_not_merged) ... ok
+test_saved_pilot_regression (__main__.LinearIntegration.test_saved_pilot_regression) ... ok
+test_units_and_large_offset (__main__.LinearIntegration.test_units_and_large_offset) ... ok
+test_unsorted_and_identical_duplicates (__main__.LinearIntegration.test_unsorted_and_identical_duplicates) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.006s
+
+OK

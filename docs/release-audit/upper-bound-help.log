@@ -1,0 +1,8 @@
+usage: upper_bound.py [-h] --pilot-output PILOT_OUTPUT --output OUTPUT
+
+One optional training-only score from a private local pilot output.
+
+options:
+  -h, --help            show this help message and exit
+  --pilot-output PILOT_OUTPUT
+  --output OUTPUT

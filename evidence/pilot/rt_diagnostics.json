@@ -1,0 +1,543 @@
+{
+  "profile": {
+    "cost_sensitivity": [
+      0,
+      1e-10,
+      1e-08,
+      1e-06,
+      2e-06,
+      4e-06,
+      8e-06,
+      1.6e-05,
+      3.2e-05,
+      6.4e-05,
+      0.000128,
+      0.000256,
+      0.000512,
+      0.001024,
+      0.002048,
+      0.004096,
+      0.008192,
+      0.016384
+    ],
+    "loss": [
+      0.5026130089320788,
+      0.5026130119432487,
+      0.5026133100490704,
+      0.502643120631237,
+      0.5026732323303952,
+      0.5027334557287114,
+      0.502853902525344,
+      0.5030947961186092,
+      0.5035765833051397,
+      0.5045401576782005,
+      0.5064673064243221,
+      0.5103216039165653,
+      0.5180301989010518,
+      0.533447388870025,
+      0.564281768807971,
+      0.6259505286838632,
+      0.7492880484356477,
+      0.913573254747841
+    ],
+    "optimal_thresholds": [
+      [
+        0.33706398593837894
+      ],
+      [
+        0.33706398593837894
+      ],
+      [
+        0.33706398593837894
+      ],
+      [
+        0.33706398593837894
+      ],
+      [
+        0.33706398593837894
+      ],
+      [
+        0.33706398593837894
+      ],
+      [
+        0.33706398593837894
+      ],
+      [
+        0.33706398593837894
+      ],
+      [
+        0.33706398593837894
+      ],
+      [
+        0.33706398593837894
+      ],
+      [
+        0.33706398593837894
+      ],
+      [
+        0.33706398593837894
+      ],
+      [
+        0.33706398593837894
+      ],
+      [
+        0.33706398593837894
+      ],
+      [
+        0.33706398593837894
+      ],
+      [
+        0.33706398593837894
+      ],
+      [
+        0.33706398593837894
+      ],
+      [
+        0.32449217529923197
+      ]
+    ],
+    "expected_correctness": [
+      0.4973869910679212,
+      0.4973869910679212,
+      0.4973869910679212,
+      0.4973869910679212,
+      0.4973869910679212,
+      0.4973869910679212,
+      0.4973869910679212,
+      0.4973869910679212,
+      0.4973869910679212,
+      0.4973869910679212,
+      0.4973869910679212,
+      0.4973869910679212,
+      0.4973869910679212,
+      0.4973869910679212,
+      0.4973869910679212,
+      0.4973869910679212,
+      0.4973869910679212,
+      0.3631467399098048
+    ],
+    "expected_cost": [
+      30.11169915815049,
+      30.11169915815049,
+      30.11169915815049,
+      30.11169915815049,
+      30.11169915815049,
+      30.11169915815049,
+      30.11169915815049,
+      30.11169915815049,
+      30.11169915815049,
+      30.11169915815049,
+      30.11169915815049,
+      30.11169915815049,
+      30.11169915815049,
+      30.11169915815049,
+      30.11169915815049,
+      30.11169915815049,
+      30.11169915815049,
+      16.889648111428578
+    ],
+    "conditional_deferral_probs": [
+      [
+        0.85197238558101,
+        0.0
+      ],
+      [
+        0.85197238558101,
+        0.0
+      ],
+      [
+        0.85197238558101,
+        0.0
+      ],
+      [
+        0.85197238558101,
+        0.0
+      ],
+      [
+        0.85197238558101,
+        0.0
+      ],
+      [
+        0.85197238558101,
+        0.0
+      ],
+      [
+        0.85197238558101,
+        0.0
+      ],
+      [
+        0.85197238558101,
+        0.0
+      ],
+      [
+        0.85197238558101,
+        0.0
+      ],
+      [
+        0.85197238558101,
+        0.0
+      ],
+      [
+        0.85197238558101,
+        0.0
+      ],
+      [
+        0.85197238558101,
+        0.0
+      ],
+      [
+        0.85197238558101,
+        0.0
+      ],
+      [
+        0.85197238558101,
+        0.0
+      ],
+      [
+        0.85197238558101,
+        0.0
+      ],
+      [
+        0.85197238558101,
+        0.0
+      ],
+      [
+        0.85197238558101,
+        0.0
+      ],
+      [
+        0.038771068356655336,
+        0.0
+      ]
+    ]
+  },
+  "optimizer_results": [
+    {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "x": [
+        0.33706398593837894
+      ],
+      "fun": 0.5026130089320788,
+      "jac": [
+        -24.106881326068144
+      ],
+      "nit": 1,
+      "nfev": 4,
+      "njev": 2,
+      "observed_objective_calls": 4,
+      "wall_seconds": 0.013871399976778775
+    },
+    {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "x": [
+        0.33706398593837894
+      ],
+      "fun": 0.5026130119432487,
+      "jac": [
+        -24.10688107071685
+      ],
+      "nit": 1,
+      "nfev": 4,
+      "njev": 2,
+      "observed_objective_calls": 4,
+      "wall_seconds": 0.012099499988835305
+    },
+    {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "x": [
+        0.33706398593837894
+      ],
+      "fun": 0.5026133100490704,
+      "jac": [
+        -24.106855013782447
+      ],
+      "nit": 1,
+      "nfev": 4,
+      "njev": 2,
+      "observed_objective_calls": 4,
+      "wall_seconds": 0.010946599999442697
+    },
+    {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "x": [
+        0.33706398593837894
+      ],
+      "fun": 0.502643120631237,
+      "jac": [
+        -24.104250352849693
+      ],
+      "nit": 1,
+      "nfev": 4,
+      "njev": 2,
+      "observed_objective_calls": 4,
+      "wall_seconds": 0.009982199990190566
+    },
+    {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "x": [
+        0.33706398593837894
+      ],
+      "fun": 0.5026732323303952,
+      "jac": [
+        -24.101619357426785
+      ],
+      "nit": 1,
+      "nfev": 4,
+      "njev": 2,
+      "observed_objective_calls": 4,
+      "wall_seconds": 0.011536000005435199
+    },
+    {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "x": [
+        0.33706398593837894
+      ],
+      "fun": 0.5027334557287114,
+      "jac": [
+        -24.09635739988765
+      ],
+      "nit": 1,
+      "nfev": 4,
+      "njev": 2,
+      "observed_objective_calls": 4,
+      "wall_seconds": 0.011945800040848553
+    },
+    {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "x": [
+        0.33706398593837894
+      ],
+      "fun": 0.502853902525344,
+      "jac": [
+        -24.085833473707158
+      ],
+      "nit": 1,
+      "nfev": 4,
+      "njev": 2,
+      "observed_objective_calls": 4,
+      "wall_seconds": 0.010934700025245547
+    },
+    {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "x": [
+        0.33706398593837894
+      ],
+      "fun": 0.5030947961186092,
+      "jac": [
+        -24.064785621346168
+      ],
+      "nit": 1,
+      "nfev": 4,
+      "njev": 2,
+      "observed_objective_calls": 4,
+      "wall_seconds": 0.01082319999113679
+    },
+    {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "x": [
+        0.33706398593837894
+      ],
+      "fun": 0.5035765833051397,
+      "jac": [
+        -24.022689905521965
+      ],
+      "nit": 1,
+      "nfev": 4,
+      "njev": 2,
+      "observed_objective_calls": 4,
+      "wall_seconds": 0.009529200033284724
+    },
+    {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "x": [
+        0.33706398593837894
+      ],
+      "fun": 0.5045401576782005,
+      "jac": [
+        -23.93849848497578
+      ],
+      "nit": 1,
+      "nfev": 4,
+      "njev": 2,
+      "observed_objective_calls": 4,
+      "wall_seconds": 0.00896519998786971
+    },
+    {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "x": [
+        0.33706398593837894
+      ],
+      "fun": 0.5064673064243221,
+      "jac": [
+        -23.77011564388342
+      ],
+      "nit": 1,
+      "nfev": 4,
+      "njev": 2,
+      "observed_objective_calls": 4,
+      "wall_seconds": 0.011495099985040724
+    },
+    {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "x": [
+        0.33706398593837894
+      ],
+      "fun": 0.5103216039165653,
+      "jac": [
+        -23.433349972800922
+      ],
+      "nit": 1,
+      "nfev": 4,
+      "njev": 2,
+      "observed_objective_calls": 4,
+      "wall_seconds": 0.010070200019981712
+    },
+    {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "x": [
+        0.33706398593837894
+      ],
+      "fun": 0.5180301989010518,
+      "jac": [
+        -22.759818619533704
+      ],
+      "nit": 1,
+      "nfev": 4,
+      "njev": 2,
+      "observed_objective_calls": 4,
+      "wall_seconds": 0.010026599979028106
+    },
+    {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "x": [
+        0.33706398593837894
+      ],
+      "fun": 0.533447388870025,
+      "jac": [
+        -21.41275591299926
+      ],
+      "nit": 1,
+      "nfev": 4,
+      "njev": 2,
+      "observed_objective_calls": 4,
+      "wall_seconds": 0.011860000027809292
+    },
+    {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "x": [
+        0.33706398593837894
+      ],
+      "fun": 0.564281768807971,
+      "jac": [
+        -18.718630499930374
+      ],
+      "nit": 1,
+      "nfev": 4,
+      "njev": 2,
+      "observed_objective_calls": 4,
+      "wall_seconds": 0.011659499956294894
+    },
+    {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "x": [
+        0.33706398593837894
+      ],
+      "fun": 0.6259505286838632,
+      "jac": [
+        -13.330379662690374
+      ],
+      "nit": 1,
+      "nfev": 4,
+      "njev": 2,
+      "observed_objective_calls": 4,
+      "wall_seconds": 0.009235000004991889
+    },
+    {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+      "x": [
+        0.33706398593837894
+      ],
+      "fun": 0.7492880484356477,
+      "jac": [
+        -2.5538779993126055
+      ],
+      "nit": 1,
+      "nfev": 4,
+      "njev": 2,
+      "observed_objective_calls": 4,
+      "wall_seconds": 0.01036379998549819
+    },
+    {
+      "success": true,
+      "status": 0,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "x": [
+        0.32449217529923197
+      ],
+      "fun": 0.913573254747841,
+      "jac": [
+        0.08193148386275567
+      ],
+      "nit": 4,
+      "nfev": 84,
+      "njev": 42,
+      "observed_objective_calls": 84,
+      "wall_seconds": 0.18854519998421893
+    }
+  ],
+  "objective": "1 - fitted_expected_correctness + lambda * training_mean_cost",
+  "bounds": [
+    [
+      0.3068309388667273,
+      0.33706398593837894
+    ]
+  ],
+  "lbfgsb_defaults": {
+    "bounds": null,
+    "disp": null,
+    "maxcor": 10,
+    "ftol": 2.220446049250313e-09,
+    "gtol": 1e-05,
+    "eps": 1e-08,
+    "maxfun": 15000,
+    "maxiter": 15000,
+    "iprint": -1,
+    "maxls": 20,
+    "finite_diff_rel_step": null
+  },
+  "instrumentation": "no extra evaluations; callback logs x only; no tolerance changes"
+}

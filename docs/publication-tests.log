@@ -1,0 +1,30 @@
+test_clipped_linear_segment (test_auc.LinearIntegration.test_clipped_linear_segment) ... ok
+test_conflicting_duplicates_rejected (test_auc.LinearIntegration.test_conflicting_duplicates_rejected) ... ok
+test_correctness_endpoints (test_auc.LinearIntegration.test_correctness_endpoints) ... ok
+test_degenerate_curves (test_auc.LinearIntegration.test_degenerate_curves) ... ok
+test_disjoint_and_touching_bounds (test_auc.LinearIntegration.test_disjoint_and_touching_bounds) ... ok
+test_interior_knots (test_auc.LinearIntegration.test_interior_knots) ... ok
+test_invalid_intervals (test_auc.LinearIntegration.test_invalid_intervals) ... ok
+test_invalid_values_and_shapes (test_auc.LinearIntegration.test_invalid_values_and_shapes) ... ok
+test_near_duplicates_not_merged (test_auc.LinearIntegration.test_near_duplicates_not_merged) ... ok
+test_saved_pilot_regression (test_auc.LinearIntegration.test_saved_pilot_regression) ... ok
+test_units_and_large_offset (test_auc.LinearIntegration.test_units_and_large_offset) ... ok
+test_unsorted_and_identical_duplicates (test_auc.LinearIntegration.test_unsorted_and_identical_duplicates) ... ok
+test_checkpoint_hash_and_metadata (test_instrumentation.InstrumentationTests.test_checkpoint_hash_and_metadata) ... ok
+test_exception_restores_module_binding (test_instrumentation.InstrumentationTests.test_exception_restores_module_binding) ... ok
+test_existing_callback_forwarded (test_instrumentation.InstrumentationTests.test_existing_callback_forwarded) ... ok
+test_failed_result_recorded_without_mutating_it (test_instrumentation.InstrumentationTests.test_failed_result_recorded_without_mutating_it) ... ok
+test_observation_no_extra_evaluations_or_changed_settings (test_instrumentation.InstrumentationTests.test_observation_no_extra_evaluations_or_changed_settings) ... ok
+test_recover_distinguishes_incumbent_from_batch_loss (test_instrumentation.InstrumentationTests.test_recover_distinguishes_incumbent_from_batch_loss) ... ok
+test_saved_bo_evaluation_accounting (test_instrumentation.InstrumentationTests.test_saved_bo_evaluation_accounting) ... ok
+test_warning_capture_does_not_suppress_original (test_instrumentation.InstrumentationTests.test_warning_capture_does_not_suppress_original) ... ok
+test_complete_cascade_set (test_reconstruction.CacheContracts.test_complete_cascade_set) ... ok
+test_selection_and_known_cache_anomalies (test_reconstruction.CacheContracts.test_selection_and_known_cache_anomalies) ... skipped 'External upstream caches are deliberately not distributed'
+test_conflicting_duplicate_cost_fails (test_reconstruction.MetricContracts.test_conflicting_duplicate_cost_fails) ... ok
+test_incomplete_summary_has_no_p_value (test_reconstruction.MetricContracts.test_incomplete_summary_has_no_p_value) ... ok
+test_known_area_and_unit_invariance (test_reconstruction.MetricContracts.test_known_area_and_unit_invariance) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 4.269s
+
+OK (skipped=1)

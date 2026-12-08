@@ -1,0 +1,209 @@
+{"event": "start", "solve": 0, "x0": [0.3219474624025531], "method": "L-BFGS-B", "bounds": [[0.3068309388667273, 0.33706398593837894]], "options": {}}
+{"event": "evaluation", "solve": 0, "evaluation": 1, "x": [0.3219474624025531], "objective": 0.638137181419282}
+{"event": "evaluation", "solve": 0, "evaluation": 2, "x": [0.3219474724025531], "objective": 0.6381371774714029}
+{"event": "evaluation", "solve": 0, "evaluation": 3, "x": [0.33706398593837894], "objective": 0.5026130089320788}
+{"event": "evaluation", "solve": 0, "evaluation": 4, "x": [0.33706397593837895], "objective": 0.502613250000892}
+{"event": "accepted_iterate", "solve": 0, "x": [0.33706398593837894]}
+{"event": "termination", "solve": 0, "success": true, "status": 0, "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL", "x": [0.33706398593837894], "fun": 0.5026130089320788, "jac": [-24.106881326068144], "nit": 1, "nfev": 4, "njev": 2, "observed_objective_calls": 4, "wall_seconds": 0.013871399976778775}
+{"event": "start", "solve": 1, "x0": [0.3219474624025531], "method": "L-BFGS-B", "bounds": [[0.3068309388667273, 0.33706398593837894]], "options": {}}
+{"event": "evaluation", "solve": 1, "evaluation": 1, "x": [0.3219474624025531], "objective": 0.6381371831058261}
+{"event": "evaluation", "solve": 1, "evaluation": 2, "x": [0.3219474724025531], "objective": 0.638137179157947}
+{"event": "evaluation", "solve": 1, "evaluation": 3, "x": [0.33706398593837894], "objective": 0.5026130119432487}
+{"event": "evaluation", "solve": 1, "evaluation": 4, "x": [0.33706397593837895], "objective": 0.5026132530120593}
+{"event": "accepted_iterate", "solve": 1, "x": [0.33706398593837894]}
+{"event": "termination", "solve": 1, "success": true, "status": 0, "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL", "x": [0.33706398593837894], "fun": 0.5026130119432487, "jac": [-24.10688107071685], "nit": 1, "nfev": 4, "njev": 2, "observed_objective_calls": 4, "wall_seconds": 0.012099499988835305}
+{"event": "start", "solve": 2, "x0": [0.3219474624025531], "method": "L-BFGS-B", "bounds": [[0.3068309388667273, 0.33706398593837894]], "options": {}}
+{"event": "evaluation", "solve": 2, "evaluation": 1, "x": [0.3219474624025531], "objective": 0.6381373500736964}
+{"event": "evaluation", "solve": 2, "evaluation": 2, "x": [0.3219474724025531], "objective": 0.6381373461258176}
+{"event": "evaluation", "solve": 2, "evaluation": 3, "x": [0.33706398593837894], "objective": 0.5026133100490704}
+{"event": "evaluation", "solve": 2, "evaluation": 4, "x": [0.33706397593837895], "objective": 0.5026135511176204}
+{"event": "accepted_iterate", "solve": 2, "x": [0.33706398593837894]}
+{"event": "termination", "solve": 2, "success": true, "status": 0, "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL", "x": [0.33706398593837894], "fun": 0.5026133100490704, "jac": [-24.106855013782447], "nit": 1, "nfev": 4, "njev": 2, "observed_objective_calls": 4, "wall_seconds": 0.010946599999442697}
+{"event": "start", "solve": 3, "x0": [0.3219474624025531], "method": "L-BFGS-B", "bounds": [[0.3068309388667273, 0.33706398593837894]], "options": {}}
+{"event": "evaluation", "solve": 3, "evaluation": 1, "x": [0.3219474624025531], "objective": 0.6381540468607273}
+{"event": "evaluation", "solve": 3, "evaluation": 2, "x": [0.3219474724025531], "objective": 0.6381540429128814}
+{"event": "evaluation", "solve": 3, "evaluation": 3, "x": [0.33706398593837894], "objective": 0.502643120631237}
+{"event": "evaluation", "solve": 3, "evaluation": 4, "x": [0.33706397593837895], "objective": 0.5026433616737404}
+{"event": "accepted_iterate", "solve": 3, "x": [0.33706398593837894]}
+{"event": "termination", "solve": 3, "success": true, "status": 0, "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL", "x": [0.33706398593837894], "fun": 0.502643120631237, "jac": [-24.104250352849693], "nit": 1, "nfev": 4, "njev": 2, "observed_objective_calls": 4, "wall_seconds": 0.009982199990190566}
+{"event": "start", "solve": 4, "x0": [0.3219474624025531], "method": "L-BFGS-B", "bounds": [[0.3068309388667273, 0.33706398593837894]], "options": {}}
+{"event": "evaluation", "solve": 4, "evaluation": 1, "x": [0.3219474624025531], "objective": 0.6381709123021726}
+{"event": "evaluation", "solve": 4, "evaluation": 2, "x": [0.3219474724025531], "objective": 0.63817090835436}
+{"event": "evaluation", "solve": 4, "evaluation": 3, "x": [0.33706398593837894], "objective": 0.5026732323303952}
+{"event": "evaluation", "solve": 4, "evaluation": 4, "x": [0.33706397593837895], "objective": 0.5026734733465886}
+{"event": "accepted_iterate", "solve": 4, "x": [0.33706398593837894]}
+{"event": "termination", "solve": 4, "success": true, "status": 0, "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL", "x": [0.33706398593837894], "fun": 0.5026732323303952, "jac": [-24.101619357426785], "nit": 1, "nfev": 4, "njev": 2, "observed_objective_calls": 4, "wall_seconds": 0.011536000005435199}
+{"event": "start", "solve": 5, "x0": [0.3219474624025531], "method": "L-BFGS-B", "bounds": [[0.3068309388667273, 0.33706398593837894]], "options": {}}
+{"event": "evaluation", "solve": 5, "evaluation": 1, "x": [0.3219474624025531], "objective": 0.6382046431850631}
+{"event": "evaluation", "solve": 5, "evaluation": 2, "x": [0.3219474724025531], "objective": 0.6382046392373171}
+{"event": "evaluation", "solve": 5, "evaluation": 3, "x": [0.33706398593837894], "objective": 0.5027334557287114}
+{"event": "evaluation", "solve": 5, "evaluation": 4, "x": [0.33706397593837895], "objective": 0.5027336966922853}
+{"event": "accepted_iterate", "solve": 5, "x": [0.33706398593837894]}
+{"event": "termination", "solve": 5, "success": true, "status": 0, "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL", "x": [0.33706398593837894], "fun": 0.5027334557287114, "jac": [-24.09635739988765], "nit": 1, "nfev": 4, "njev": 2, "observed_objective_calls": 4, "wall_seconds": 0.011945800040848553}
+{"event": "start", "solve": 6, "x0": [0.3219474624025531], "method": "L-BFGS-B", "bounds": [[0.3068309388667273, 0.33706398593837894]], "options": {}}
+{"event": "evaluation", "solve": 6, "evaluation": 1, "x": [0.3219474624025531], "objective": 0.6382721049508443}
+{"event": "evaluation", "solve": 6, "evaluation": 2, "x": [0.3219474724025531], "objective": 0.6382721010032312}
+{"event": "evaluation", "solve": 6, "evaluation": 3, "x": [0.33706398593837894], "objective": 0.502853902525344}
+{"event": "evaluation", "solve": 6, "evaluation": 4, "x": [0.33706397593837895], "objective": 0.5028541433836786}
+{"event": "accepted_iterate", "solve": 6, "x": [0.33706398593837894]}
+{"event": "termination", "solve": 6, "success": true, "status": 0, "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL", "x": [0.33706398593837894], "fun": 0.502853902525344, "jac": [-24.085833473707158], "nit": 1, "nfev": 4, "njev": 2, "observed_objective_calls": 4, "wall_seconds": 0.010934700025245547}
+{"event": "start", "solve": 7, "x0": [0.3219474624025531], "method": "L-BFGS-B", "bounds": [[0.3068309388667273, 0.33706398593837894]], "options": {}}
+{"event": "evaluation", "solve": 7, "evaluation": 1, "x": [0.3219474624025531], "objective": 0.6384070284824066}
+{"event": "evaluation", "solve": 7, "evaluation": 2, "x": [0.3219474724025531], "objective": 0.6384070245350595}
+{"event": "evaluation", "solve": 7, "evaluation": 3, "x": [0.33706398593837894], "objective": 0.5030947961186092}
+{"event": "evaluation", "solve": 7, "evaluation": 4, "x": [0.33706397593837895], "objective": 0.5030950367664653}
+{"event": "accepted_iterate", "solve": 7, "x": [0.33706398593837894]}
+{"event": "termination", "solve": 7, "success": true, "status": 0, "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL", "x": [0.33706398593837894], "fun": 0.5030947961186092, "jac": [-24.064785621346168], "nit": 1, "nfev": 4, "njev": 2, "observed_objective_calls": 4, "wall_seconds": 0.01082319999113679}
+{"event": "start", "solve": 8, "x0": [0.3219474624025531], "method": "L-BFGS-B", "bounds": [[0.3068309388667273, 0.33706398593837894]], "options": {}}
+{"event": "evaluation", "solve": 8, "evaluation": 1, "x": [0.3219474624025531], "objective": 0.6386768755455311}
+{"event": "evaluation", "solve": 8, "evaluation": 2, "x": [0.3219474724025531], "objective": 0.6386768715987161}
+{"event": "evaluation", "solve": 8, "evaluation": 3, "x": [0.33706398593837894], "objective": 0.5035765833051397}
+{"event": "evaluation", "solve": 8, "evaluation": 4, "x": [0.33706397593837895], "objective": 0.5035768235320386}
+{"event": "accepted_iterate", "solve": 8, "x": [0.33706398593837894]}
+{"event": "termination", "solve": 8, "success": true, "status": 0, "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL", "x": [0.33706398593837894], "fun": 0.5035765833051397, "jac": [-24.022689905521965], "nit": 1, "nfev": 4, "njev": 2, "observed_objective_calls": 4, "wall_seconds": 0.009529200033284724}
+{"event": "start", "solve": 9, "x0": [0.3219474624025531], "method": "L-BFGS-B", "bounds": [[0.3068309388667273, 0.33706398593837894]], "options": {}}
+{"event": "evaluation", "solve": 9, "evaluation": 1, "x": [0.3219474624025531], "objective": 0.6392165696717803}
+{"event": "evaluation", "solve": 9, "evaluation": 2, "x": [0.3219474724025531], "objective": 0.6392165657260295}
+{"event": "evaluation", "solve": 9, "evaluation": 3, "x": [0.33706398593837894], "objective": 0.5045401576782005}
+{"event": "evaluation", "solve": 9, "evaluation": 4, "x": [0.33706397593837895], "objective": 0.5045403970631852}
+{"event": "accepted_iterate", "solve": 9, "x": [0.33706398593837894]}
+{"event": "termination", "solve": 9, "success": true, "status": 0, "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL", "x": [0.33706398593837894], "fun": 0.5045401576782005, "jac": [-23.93849848497578], "nit": 1, "nfev": 4, "njev": 2, "observed_objective_calls": 4, "wall_seconds": 0.00896519998786971}
+{"event": "start", "solve": 10, "x0": [0.3219474624025531], "method": "L-BFGS-B", "bounds": [[0.3068309388667273, 0.33706398593837894]], "options": {}}
+{"event": "evaluation", "solve": 10, "evaluation": 1, "x": [0.3219474624025531], "objective": 0.6402959579242785}
+{"event": "evaluation", "solve": 10, "evaluation": 2, "x": [0.3219474724025531], "objective": 0.6402959539806561}
+{"event": "evaluation", "solve": 10, "evaluation": 3, "x": [0.33706398593837894], "objective": 0.5064673064243221}
+{"event": "evaluation", "solve": 10, "evaluation": 4, "x": [0.33706397593837895], "objective": 0.5064675441254785}
+{"event": "accepted_iterate", "solve": 10, "x": [0.33706398593837894]}
+{"event": "termination", "solve": 10, "success": true, "status": 0, "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL", "x": [0.33706398593837894], "fun": 0.5064673064243221, "jac": [-23.77011564388342], "nit": 1, "nfev": 4, "njev": 2, "observed_objective_calls": 4, "wall_seconds": 0.011495099985040724}
+{"event": "start", "solve": 11, "x0": [0.3219474624025531], "method": "L-BFGS-B", "bounds": [[0.3068309388667273, 0.33706398593837894]], "options": {}}
+{"event": "evaluation", "solve": 11, "evaluation": 1, "x": [0.3219474624025531], "objective": 0.6424547344292751}
+{"event": "evaluation", "solve": 11, "evaluation": 2, "x": [0.3219474724025531], "objective": 0.6424547304899093}
+{"event": "evaluation", "solve": 11, "evaluation": 3, "x": [0.33706398593837894], "objective": 0.5103216039165653}
+{"event": "evaluation", "solve": 11, "evaluation": 4, "x": [0.33706397593837895], "objective": 0.5103218382500649}
+{"event": "accepted_iterate", "solve": 11, "x": [0.33706398593837894]}
+{"event": "termination", "solve": 11, "success": true, "status": 0, "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL", "x": [0.33706398593837894], "fun": 0.5103216039165653, "jac": [-23.433349972800922], "nit": 1, "nfev": 4, "njev": 2, "observed_objective_calls": 4, "wall_seconds": 0.010070200019981712}
+{"event": "start", "solve": 12, "x0": [0.3219474624025531], "method": "L-BFGS-B", "bounds": [[0.3068309388667273, 0.33706398593837894]], "options": {}}
+{"event": "evaluation", "solve": 12, "evaluation": 1, "x": [0.3219474624025531], "objective": 0.6467722874392683}
+{"event": "evaluation", "solve": 12, "evaluation": 2, "x": [0.3219474724025531], "objective": 0.6467722835084158}
+{"event": "evaluation", "solve": 12, "evaluation": 3, "x": [0.33706398593837894], "objective": 0.5180301989010518}
+{"event": "evaluation", "solve": 12, "evaluation": 4, "x": [0.33706397593837895], "objective": 0.5180304264992379}
+{"event": "accepted_iterate", "solve": 12, "x": [0.33706398593837894]}
+{"event": "termination", "solve": 12, "success": true, "status": 0, "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL", "x": [0.33706398593837894], "fun": 0.5180301989010518, "jac": [-22.759818619533704], "nit": 1, "nfev": 4, "njev": 2, "observed_objective_calls": 4, "wall_seconds": 0.010026599979028106}
+{"event": "start", "solve": 13, "x0": [0.3219474624025531], "method": "L-BFGS-B", "bounds": [[0.3068309388667273, 0.33706398593837894]], "options": {}}
+{"event": "evaluation", "solve": 13, "evaluation": 1, "x": [0.3219474624025531], "objective": 0.6554073934592546}
+{"event": "evaluation", "solve": 13, "evaluation": 2, "x": [0.3219474724025531], "objective": 0.6554073895454285}
+{"event": "evaluation", "solve": 13, "evaluation": 3, "x": [0.33706398593837894], "objective": 0.533447388870025}
+{"event": "evaluation", "solve": 13, "evaluation": 4, "x": [0.33706397593837895], "objective": 0.533447602997584}
+{"event": "accepted_iterate", "solve": 13, "x": [0.33706398593837894]}
+{"event": "termination", "solve": 13, "success": true, "status": 0, "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL", "x": [0.33706398593837894], "fun": 0.533447388870025, "jac": [-21.41275591299926], "nit": 1, "nfev": 4, "njev": 2, "observed_objective_calls": 4, "wall_seconds": 0.011860000027809292}
+{"event": "start", "solve": 14, "x0": [0.3219474624025531], "method": "L-BFGS-B", "bounds": [[0.3068309388667273, 0.33706398593837894]], "options": {}}
+{"event": "evaluation", "solve": 14, "evaluation": 1, "x": [0.3219474624025531], "objective": 0.6726776054992272}
+{"event": "evaluation", "solve": 14, "evaluation": 2, "x": [0.3219474724025531], "objective": 0.6726776016194542}
+{"event": "evaluation", "solve": 14, "evaluation": 3, "x": [0.33706398593837894], "objective": 0.564281768807971}
+{"event": "evaluation", "solve": 14, "evaluation": 4, "x": [0.33706397593837895], "objective": 0.5642819559942759}
+{"event": "accepted_iterate", "solve": 14, "x": [0.33706398593837894]}
+{"event": "termination", "solve": 14, "success": true, "status": 0, "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL", "x": [0.33706398593837894], "fun": 0.564281768807971, "jac": [-18.718630499930374], "nit": 1, "nfev": 4, "njev": 2, "observed_objective_calls": 4, "wall_seconds": 0.011659499956294894}
+{"event": "start", "solve": 15, "x0": [0.3219474624025531], "method": "L-BFGS-B", "bounds": [[0.3068309388667273, 0.33706398593837894]], "options": {}}
+{"event": "evaluation", "solve": 15, "evaluation": 1, "x": [0.3219474624025531], "objective": 0.7072180295791722}
+{"event": "evaluation", "solve": 15, "evaluation": 2, "x": [0.3219474724025531], "objective": 0.7072180257675057}
+{"event": "evaluation", "solve": 15, "evaluation": 3, "x": [0.33706398593837894], "objective": 0.6259505286838632}
+{"event": "evaluation", "solve": 15, "evaluation": 4, "x": [0.33706397593837895], "objective": 0.6259506619876598}
+{"event": "accepted_iterate", "solve": 15, "x": [0.33706398593837894]}
+{"event": "termination", "solve": 15, "success": true, "status": 0, "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL", "x": [0.33706398593837894], "fun": 0.6259505286838632, "jac": [-13.330379662690374], "nit": 1, "nfev": 4, "njev": 2, "observed_objective_calls": 4, "wall_seconds": 0.009235000004991889}
+{"event": "start", "solve": 16, "x0": [0.3219474624025531], "method": "L-BFGS-B", "bounds": [[0.3068309388667273, 0.33706398593837894]], "options": {}}
+{"event": "evaluation", "solve": 16, "evaluation": 1, "x": [0.3219474624025531], "objective": 0.7762988777390625}
+{"event": "evaluation", "solve": 16, "evaluation": 2, "x": [0.3219474724025531], "objective": 0.7762988740636085}
+{"event": "evaluation", "solve": 16, "evaluation": 3, "x": [0.33706398593837894], "objective": 0.7492880484356477}
+{"event": "evaluation", "solve": 16, "evaluation": 4, "x": [0.33706397593837895], "objective": 0.7492880739744276}
+{"event": "accepted_iterate", "solve": 16, "x": [0.33706398593837894]}
+{"event": "termination", "solve": 16, "success": true, "status": 0, "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL", "x": [0.33706398593837894], "fun": 0.7492880484356477, "jac": [-2.5538779993126055], "nit": 1, "nfev": 4, "njev": 2, "observed_objective_calls": 4, "wall_seconds": 0.01036379998549819}
+{"event": "start", "solve": 17, "x0": [0.3219474624025531], "method": "L-BFGS-B", "bounds": [[0.3068309388667273, 0.33706398593837894]], "options": {}}
+{"event": "evaluation", "solve": 17, "evaluation": 1, "x": [0.3219474624025531], "objective": 0.9144605740588431}
+{"event": "evaluation", "solve": 17, "evaluation": 2, "x": [0.3219474724025531], "objective": 0.9144605706558142}
+{"event": "evaluation", "solve": 17, "evaluation": 3, "x": [0.33706398593837894], "objective": 0.9959630879392165}
+{"event": "evaluation", "solve": 17, "evaluation": 4, "x": [0.33706397593837895], "objective": 0.9959628979479634}
+{"event": "evaluation", "solve": 17, "evaluation": 5, "x": [0.32399473594965406], "objective": 0.9138133180880488}
+{"event": "evaluation", "solve": 17, "evaluation": 6, "x": [0.32399474594965405], "objective": 0.9138133138485542}
+{"event": "evaluation", "solve": 17, "evaluation": 7, "x": [0.33052936094401647], "objective": 0.9219850842813544}
+{"event": "evaluation", "solve": 17, "evaluation": 8, "x": [0.33052937094401647], "objective": 0.9219851076420338}
+{"event": "evaluation", "solve": 17, "evaluation": 9, "x": [0.32463088776143056], "objective": 0.9135924891054814}
+{"event": "evaluation", "solve": 17, "evaluation": 10, "x": [0.32463089776143056], "objective": 0.9135924900573444}
+{"event": "accepted_iterate", "solve": 17, "x": [0.32463088776143056]}
+{"event": "evaluation", "solve": 17, "evaluation": 11, "x": [0.3240443626618164], "objective": 0.9137916841311281}
+{"event": "evaluation", "solve": 17, "evaluation": 12, "x": [0.3240443726618164], "objective": 0.9137916796506993}
+{"event": "evaluation", "solve": 17, "evaluation": 13, "x": [0.32459260849052896], "objective": 0.9135883775571623}
+{"event": "evaluation", "solve": 17, "evaluation": 14, "x": [0.32459261849052895], "objective": 0.91358837875257}
+{"event": "evaluation", "solve": 17, "evaluation": 15, "x": [0.324554526581839], "objective": 0.913583371741276}
+{"event": "evaluation", "solve": 17, "evaluation": 16, "x": [0.32455453658183897], "objective": 0.9135833731739522}
+{"event": "evaluation", "solve": 17, "evaluation": 17, "x": [0.3242994446218277], "objective": 0.9136759910199197}
+{"event": "evaluation", "solve": 17, "evaluation": 18, "x": [0.3242994546218277], "objective": 0.9136759858381878}
+{"event": "evaluation", "solve": 17, "evaluation": 19, "x": [0.3245319989460261], "objective": 0.9135799883883717}
+{"event": "evaluation", "solve": 17, "evaluation": 20, "x": [0.3245320089460261], "objective": 0.9135799899590846}
+{"event": "evaluation", "solve": 17, "evaluation": 21, "x": [0.3245133337917405], "objective": 0.913576950859091}
+{"event": "evaluation", "solve": 17, "evaluation": 22, "x": [0.3245133437917405], "objective": 0.913576952542883}
+{"event": "evaluation", "solve": 17, "evaluation": 23, "x": [0.3244063892067841], "objective": 0.9136185830057264}
+{"event": "evaluation", "solve": 17, "evaluation": 24, "x": [0.3244063992067841], "objective": 0.9136185779883379}
+{"event": "evaluation", "solve": 17, "evaluation": 25, "x": [0.32450378873796765], "objective": 0.9135753162338534}
+{"event": "evaluation", "solve": 17, "evaluation": 26, "x": [0.32450379873796764], "objective": 0.9135753179750237}
+{"event": "evaluation", "solve": 17, "evaluation": 27, "x": [0.3244961727462641], "objective": 0.9135739727735162}
+{"event": "evaluation", "solve": 17, "evaluation": 28, "x": [0.3244961827462641], "objective": 0.9135739745602522}
+{"event": "evaluation", "solve": 17, "evaluation": 29, "x": [0.3244512809765241], "objective": 0.9135954381185356}
+{"event": "evaluation", "solve": 17, "evaluation": 30, "x": [0.3244512909765241], "objective": 0.9135954328232277}
+{"event": "evaluation", "solve": 17, "evaluation": 31, "x": [0.32449281488597675], "objective": 0.9135733694386683}
+{"event": "evaluation", "solve": 17, "evaluation": 32, "x": [0.32449282488597675], "objective": 0.9135733712454335}
+{"event": "evaluation", "solve": 17, "evaluation": 33, "x": [0.3244900446407869], "objective": 0.9135744368447329}
+{"event": "evaluation", "solve": 17, "evaluation": 34, "x": [0.3244900546407869], "objective": 0.9135744313035035}
+{"event": "evaluation", "solve": 17, "evaluation": 35, "x": [0.32449281488597675], "objective": 0.9135733694386683}
+{"event": "evaluation", "solve": 17, "evaluation": 36, "x": [0.32449282488597675], "objective": 0.9135733712454335}
+{"event": "accepted_iterate", "solve": 17, "x": [0.32449281488597675]}
+{"event": "evaluation", "solve": 17, "evaluation": 37, "x": [0.3233795106691511], "objective": 0.9140147114474959}
+{"event": "evaluation", "solve": 17, "evaluation": 38, "x": [0.3233795206691511], "objective": 0.9140147086829578}
+{"event": "evaluation", "solve": 17, "evaluation": 39, "x": [0.32440866240608274], "objective": 0.9136174408809836}
+{"event": "evaluation", "solve": 17, "evaluation": 40, "x": [0.32440867240608273], "objective": 0.9136174358496971}
+{"event": "evaluation", "solve": 17, "evaluation": 41, "x": [0.3244872125037217], "objective": 0.9135760036160246}
+{"event": "evaluation", "solve": 17, "evaluation": 42, "x": [0.3244872225037217], "objective": 0.9135759980929515}
+{"event": "evaluation", "solve": 17, "evaluation": 43, "x": [0.3244923758427549], "objective": 0.9135732900551271}
+{"event": "evaluation", "solve": 17, "evaluation": 44, "x": [0.3244923858427549], "objective": 0.9135732918645084}
+{"event": "evaluation", "solve": 17, "evaluation": 45, "x": [0.3244920209175397], "objective": 0.9135733404973104}
+{"event": "evaluation", "solve": 17, "evaluation": 46, "x": [0.3244920309175397], "objective": 0.9135733349433934}
+{"event": "evaluation", "solve": 17, "evaluation": 47, "x": [0.3244922681939944], "objective": 0.9135732705735893}
+{"event": "evaluation", "solve": 17, "evaluation": 48, "x": [0.3244922781939944], "objective": 0.9135732723836119}
+{"event": "evaluation", "solve": 17, "evaluation": 49, "x": [0.3244922316617382], "objective": 0.9135732639606619}
+{"event": "evaluation", "solve": 17, "evaluation": 50, "x": [0.3244922416617382], "objective": 0.9135732657709021}
+{"event": "evaluation", "solve": 17, "evaluation": 51, "x": [0.32449220893282604], "objective": 0.913573259845961}
+{"event": "evaluation", "solve": 17, "evaluation": 52, "x": [0.32449221893282604], "objective": 0.9135732616563367}
+{"event": "evaluation", "solve": 17, "evaluation": 53, "x": [0.3244921149251829], "objective": 0.9135732882837094}
+{"event": "evaluation", "solve": 17, "evaluation": 54, "x": [0.32449212492518287], "objective": 0.9135732827291885}
+{"event": "evaluation", "solve": 17, "evaluation": 55, "x": [0.32449219617904673], "objective": 0.9135732575369615}
+{"event": "evaluation", "solve": 17, "evaluation": 56, "x": [0.3244922061790467], "objective": 0.9135732593474131}
+{"event": "evaluation", "solve": 17, "evaluation": 57, "x": [0.3244921878495926], "objective": 0.9135732560289085}
+{"event": "evaluation", "solve": 17, "evaluation": 58, "x": [0.3244921978495926], "objective": 0.9135732578394098}
+{"event": "evaluation", "solve": 17, "evaluation": 59, "x": [0.32449215138738774], "objective": 0.9135732680303918}
+{"event": "evaluation", "solve": 17, "evaluation": 60, "x": [0.32449216138738773], "objective": 0.9135732624756366}
+{"event": "evaluation", "solve": 17, "evaluation": 61, "x": [0.3244921878495926], "objective": 0.9135732560289085}
+{"event": "evaluation", "solve": 17, "evaluation": 62, "x": [0.3244921978495926], "objective": 0.9135732578394098}
+{"event": "accepted_iterate", "solve": 17, "x": [0.3244921878495926]}
+{"event": "evaluation", "solve": 17, "evaluation": 63, "x": [0.32337658148470677], "objective": 0.9140155198235445}
+{"event": "evaluation", "solve": 17, "evaluation": 64, "x": [0.32337659148470677], "objective": 0.9140155170685855}
+{"event": "evaluation", "solve": 17, "evaluation": 65, "x": [0.3244077938586058], "objective": 0.913617877638726}
+{"event": "evaluation", "solve": 17, "evaluation": 66, "x": [0.3244078038586058], "objective": 0.913617872612752}
+{"event": "evaluation", "solve": 17, "evaluation": 67, "x": [0.3244866231793156], "objective": 0.9135763289910923}
+{"event": "evaluation", "solve": 17, "evaluation": 68, "x": [0.3244866331793156], "objective": 0.9135763234717935}
+{"event": "evaluation", "solve": 17, "evaluation": 69, "x": [0.32449182686593336], "objective": 0.9135734482592445}
+{"event": "evaluation", "solve": 17, "evaluation": 70, "x": [0.32449183686593336], "objective": 0.913573442706574}
+{"event": "evaluation", "solve": 17, "evaluation": 71, "x": [0.3244921633546299], "objective": 0.9135732613828743}
+{"event": "evaluation", "solve": 17, "evaluation": 72, "x": [0.3244921733546299], "objective": 0.9135732558280423}
+{"event": "evaluation", "solve": 17, "evaluation": 73, "x": [0.32449218284552833], "objective": 0.9135732551228999}
+{"event": "evaluation", "solve": 17, "evaluation": 74, "x": [0.3244921928455283], "objective": 0.9135732569334309}
+{"event": "evaluation", "solve": 17, "evaluation": 75, "x": [0.32449218039350947], "objective": 0.913573254678945}
+{"event": "evaluation", "solve": 17, "evaluation": 76, "x": [0.32449219039350946], "objective": 0.9135732564894907}
+{"event": "evaluation", "solve": 17, "evaluation": 77, "x": [0.32449217187406965], "objective": 0.9135732566504726}
+{"event": "evaluation", "solve": 17, "evaluation": 78, "x": [0.32449218187406964], "objective": 0.9135732549470108}
+{"event": "evaluation", "solve": 17, "evaluation": 79, "x": [0.3244921794369354], "objective": 0.9135732545057498}
+{"event": "evaluation", "solve": 17, "evaluation": 80, "x": [0.3244921894369354], "objective": 0.9135732563163013}
+{"event": "evaluation", "solve": 17, "evaluation": 81, "x": [0.32449217872439434], "objective": 0.9135732543767383}
+{"event": "evaluation", "solve": 17, "evaluation": 82, "x": [0.32449218872439434], "objective": 0.913573256187294}
+{"event": "evaluation", "solve": 17, "evaluation": 83, "x": [0.32449217529923197], "objective": 0.913573254747841}
+{"event": "evaluation", "solve": 17, "evaluation": 84, "x": [0.32449218529923196], "objective": 0.9135732555671559}
+{"event": "accepted_iterate", "solve": 17, "x": [0.32449217529923197]}
+{"event": "termination", "solve": 17, "success": true, "status": 0, "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH", "x": [0.32449217529923197], "fun": 0.913573254747841, "jac": [0.08193148386275567], "nit": 4, "nfev": 84, "njev": 42, "observed_objective_calls": 84, "wall_seconds": 0.18854519998421893}

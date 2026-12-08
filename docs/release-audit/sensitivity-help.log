@@ -1,0 +1,8 @@
+usage: hebo_sensitivity.py [-h] --pilot-output PILOT_OUTPUT --output OUTPUT
+
+Optional NEW five-batch training-only HEBO experiment, not evidence replay.
+
+options:
+  -h, --help            show this help message and exit
+  --pilot-output PILOT_OUTPUT
+  --output OUTPUT

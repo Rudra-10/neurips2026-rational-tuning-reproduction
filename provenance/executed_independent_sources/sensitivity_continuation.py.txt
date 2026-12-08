@@ -1,0 +1,254 @@
+"""ONE training-only HEBO stopping sensitivity: lambda=1e-10, 5x4 proposals."""
+import hashlib
+import importlib.metadata
+import inspect
+import json
+import math
+import os
+import platform
+import random
+import re
+import socket
+import sys
+import time
+import warnings
+from pathlib import Path
+
+
+def no_network(*args, **kwargs):
+    raise RuntimeError('Outbound networking is disabled for this local sensitivity analysis')
+
+
+socket.socket.connect = no_network
+socket.socket.connect_ex = no_network
+socket.create_connection = no_network
+BASE = Path(__file__).resolve().parent
+OUT = BASE/'controlled_continuation'
+OUT.mkdir(exist_ok=False)
+ROOT = BASE.parents[2]
+SOURCE = ROOT/'reproduction/outputs/instrumented_pilot_20261206_234818/run'
+LAMBDA = 1e-10
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def save(name, value):
+    (OUT/name).write_text(json.dumps(value, indent=2, allow_nan=False), encoding='utf-8')
+
+
+def main():
+    if (OUT/'manifest.json').exists():
+        raise RuntimeError('Refusing a second experiment invocation in the same directory')
+    start, cpu_start = time.perf_counter(), time.process_time()
+    manifest = {'status': 'preflight', 'scope': 'one MedMCQA [0,1], lambda=1e-10, training only',
+                'python': sys.version, 'platform': platform.platform(), 'experiment_sha256': sha(Path(__file__)),
+                'no_network': True, 'optimizer_evaluations': 0, 'new_objective_calls': 0, 'prior_objective_calls_reused': 4, 'total_actual_objective_calls': 4}
+    save('manifest.json', manifest)
+    preservation = {}
+    try:
+        if sys.version_info[:3] != (3, 11, 9) or Path(sys.prefix).resolve() != (ROOT/'.venv').resolve():
+            raise ValueError('Existing project Python 3.11.9 .venv required')
+        old_manifest = json.loads((SOURCE/'manifest.json').read_text())
+        manifest['author_commit'] = old_manifest['head']
+        normal = lambda s: re.sub(r'[-_.]+', '-', s).lower()
+        packages = {d.metadata['Name']: d.version for d in importlib.metadata.distributions()}
+        if {normal(k): v for k, v in packages.items()} != {normal(k): v for k, v in old_manifest['packages'].items()}:
+            raise ValueError('Dependency versions differ from the primary pilot')
+        save('package-versions.json', packages)
+        save('package-direct-urls.json', {d.metadata['Name']: d.read_text('direct_url.json')
+              for d in importlib.metadata.distributions() if d.read_text('direct_url.json')})
+        previous = json.loads((SOURCE/'medmcqa_cascade_0_1.json').read_text())
+        if previous['benchmark'] != 'medmcqa' or previous['cascade'] != [0, 1]:
+            raise ValueError('Wrong source experiment')
+        index = previous['cost_sensitivities'].index(LAMBDA)
+        reference = previous['bo_log'][index]
+        if len(reference['history']) != 2 or reference['batch_size'] != 4 or reference['model_name'] != 'gp':
+            raise ValueError('Unexpected original HEBO settings')
+        expected_seed = int.from_bytes(hashlib.sha256(f'20261205:medmcqa:[0, 1]:{index}'.encode()).digest()[:4], 'big')
+        if expected_seed != reference['seed']:
+            raise ValueError('Recorded seed mismatch')
+        inputs = {name: sha(SOURCE/name) for name in ('medmcqa_calibrated_arrays.npz', 'medmcqa_subset.json',
+                  'medmcqa_calibrators.pkl', 'medmcqa_calibration.json', 'medmcqa_cascade_0_1.json', 'manifest.json')}
+        for path, digest in json.loads((ROOT/'reproduction/outputs/auc_review_20261206/validation.json').read_text())['historical_pilot_artifact_hashes'].items():
+            if sha(ROOT/path) != digest:
+                raise ValueError('Historical pilot artifact changed')
+        original = json.loads((ROOT/'reproduction/outputs/pilot_20261206/original-hashes-before.json').read_text(encoding='utf-8-sig'))
+        for row in original:
+            if sha(ROOT/row['path']).lower() != row['sha256'].lower():
+                raise ValueError('Original research file changed')
+        preservation = {str(p.relative_to(ROOT)): sha(p) for p in (ROOT/'reproduction/outputs').rglob('*')
+                        if p.is_file() and OUT not in p.parents}
+        save('historical-output-hashes.json', preservation)
+        if sha(ROOT/'experiments/optimize_cascade.py') != old_manifest['author_sha256']:
+            raise ValueError('Author code differs from the primary pilot')
+
+        import numpy as np
+        import torch
+        from hebo.design_space.design_space import DesignSpace
+        from hebo.optimizers.hebo import HEBO
+        sys.path.insert(0, str(ROOT/'experiments'))
+        import optimize_cascade as author
+        # Only replay scoring is used; no RT fit/profile/minimize is called.
+        with np.load(SOURCE/'medmcqa_calibrated_arrays.npz') as arrays:
+            training_conf = arrays['train'].copy()
+            training_labels = arrays['training_labels'].copy()
+            indices = arrays['subset_indices'].tolist()
+            # Deliberately do not access arrays['test'] or any held-out cache.
+        frozen = json.loads((SOURCE/'medmcqa_subset.json').read_text())
+        if indices != frozen['indices'] or indices != previous['subset_indices'] or len(set(indices)) != 27:
+            raise ValueError('Training rows differ')
+        if training_conf.shape != (27, 2) or training_labels.shape != (27, 5):
+            raise ValueError('Unexpected frozen training shapes')
+        if not np.isfinite(training_conf).all() or not np.isfinite(training_labels).all():
+            raise ValueError('Nonfinite frozen training data')
+        train = {'calib_conf': training_conf, 'corr': training_labels}
+        costs = np.array(previous['train_costs'])
+        bounds = [[np.float64(a), np.float64(b)] for a,b in reference['search_bounds']]
+        prior_batch = json.loads((BASE/'history.json').read_text())[0]
+        diagnosis = json.loads((BASE/'precision-diagnostic.json').read_text())
+        if not diagnosis['corrected_initialization_exact'] or not all(diagnosis['first_batch_training_routing_masks_equal']):
+            raise ValueError('Precision repair was not validated')
+        zero_log = previous['bo_log'][previous['cost_sensitivities'].index(0.)]
+        known = []
+        for batch in zero_log['history']:
+            for threshold, metrics in zip(batch['thresholds'], batch['training_replay_metrics']):
+                known.append({'threshold': threshold, 'training_correctness': metrics['correctness'],
+                              'training_cost': metrics['cost'],
+                              'objective_at_target_lambda': 1-metrics['correctness']+LAMBDA*metrics['cost']})
+        known = min(known, key=lambda row: row['objective_at_target_lambda'])
+        save('known-lambda-zero-reference.json', known)
+        config = {'benchmark': 'medmcqa', 'cascade': [0, 1], 'lambda': LAMBDA,
+                  'indices': indices, 'source_base_seed': 20261205, 'hebo_seed': reference['seed'],
+                  'costs': costs.tolist(), 'bounds': bounds, 'batch_size': 4, 'batches': 5,
+                  'model_name': 'gp', 'rand_sample': reference['initial_random_observation_target'],
+                  'model_config': reference['model_config'], 'source_input_sha256': inputs,
+                  'objective': '1 - empirical_training_correctness + lambda * unchanged_training_mean_cost',
+                  'only_change': 'replace incumbent-plateau early exit with exactly five batches',
+                  'precision_restore': 'numpy.float64 bound types as in primary pilot',
+                  'recovery': 'reuse four prior losses after exact training-route equivalence check; only 16 new score calls',
+                  'prior_attempt_manifest_sha256': sha(BASE/'manifest.json'),
+                  'old_tolerance_for_diagnostics_only': reference['tolerance'],
+                  'held_out_data_used': False, 'rt_fit_or_optimization': False,
+                  'environment': {k: os.environ.get(k) for k in ('PYTHONHASHSEED','OMP_NUM_THREADS','MKL_NUM_THREADS','OPENBLAS_NUM_THREADS')}}
+        save('configuration.json', config)
+        save('original-two-batch-history.json', reference)
+        # Match run.py: imports first, then reset all RNGs before DesignSpace/HEBO.
+        seed = reference['seed']
+        random.seed(seed)
+        np.random.seed(seed % 2**32)
+        torch.manual_seed(seed % 2**63)
+        torch.set_num_threads(1)
+        torch.use_deterministic_algorithms(True)
+        names = ['t0']
+        space = DesignSpace().parse([{'name': 't0', 'type': 'num', 'lb': bounds[0][0], 'ub': bounds[0][1]}])
+        kwargs = {'model_name': 'gp', 'rand_sample': reference['initial_random_observation_target']}
+        if 'scramble_seed' in inspect.signature(HEBO).parameters:
+            kwargs['scramble_seed'] = seed % 2**31
+        opt = HEBO(space, **kwargs)
+        if 'scramble_seed' not in kwargs:
+            opt.sobol = torch.quasirandom.SobolEngine(1, scramble=True, seed=seed % 2**31)
+        if opt.model_config != reference['model_config']:
+            raise ValueError('GP defaults changed')
+        history, best, best_threshold = [], float('inf'), None
+        manifest['status'] = 'running'
+        save('manifest.json', manifest)
+        with (OUT/'events.jsonl').open('x', encoding='utf-8') as events:
+            def emit(event, **fields):
+                events.write(json.dumps({'event': event, **fields}, allow_nan=False)+'\n')
+                events.flush()
+            emit('initialization', **{k: config[k] for k in ('hebo_seed','batch_size','rand_sample','bounds','model_name','model_config')})
+            for batch_number in range(1, 6):
+                suggestions = opt.suggest(n_suggestions=4)
+                if len(suggestions) != 4:
+                    raise ValueError('HEBO returned wrong batch size')
+                losses, replay = [], []
+                prior_best = best
+                for candidate, t in enumerate(suggestions[names].to_numpy(dtype=float), 1):
+                    if batch_number == 1:
+                        prior_t = prior_batch['thresholds'][candidate-1]
+                        if not np.array_equal(training_conf[:,0] <= t[0], training_conf[:,0] <= prior_t[0]):
+                            raise ValueError('Cached first-batch objective not route-equivalent')
+                        prior_metrics = prior_batch['training_replay_metrics'][candidate-1]
+                        scores = {'expected_correctness_test': prior_metrics['correctness'], 'expected_cost_test': prior_metrics['cost']}
+                        loss = np.float64(prior_batch['losses'][candidate-1])
+                    else:
+                        scores = author.score_cascade(t, [0, 1], costs, train)
+                        loss = 1-scores['expected_correctness_test']+LAMBDA*scores['expected_cost_test']
+                        manifest['new_objective_calls'] += 1
+                        manifest['total_actual_objective_calls'] = 4+manifest['new_objective_calls']
+                    if not np.isfinite(loss):
+                        raise ValueError('Nonfinite training objective')
+                    losses.append(loss)
+                    replay.append({'correctness': float(scores['expected_correctness_test']), 'cost': float(scores['expected_cost_test'])})
+                    if loss < best:
+                        best, best_threshold = float(loss), t.copy()
+                    manifest['optimizer_evaluations'] += 1
+                    emit('candidate', batch=batch_number, candidate=candidate, threshold=t.tolist(),
+                         objective_value_source='memoized_route_equivalent_prior_call' if batch_number == 1 else 'new_author_score_call',
+                         objective=float(loss), incumbent=best, training_correctness=replay[-1]['correctness'], training_cost=replay[-1]['cost'])
+                opt.observe(suggestions, np.array(losses).reshape(-1, 1))
+                row = {'batch': batch_number, 'thresholds': suggestions[names].to_numpy().tolist(),
+                       'losses': [float(v) for v in losses], 'incumbent': best, 'training_replay_metrics': replay}
+                history.append(row)
+                baseline_would_stop = batch_number >= 2 and abs(prior_best-best) < reference['tolerance']
+                emit('stopping_check', batch=batch_number, incumbent_change=None if batch_number == 1 else abs(prior_best-best),
+                     original_rule_would_stop=baseline_would_stop,
+                     action='fixed_five_batch_budget_complete' if batch_number == 5 else 'continue_fixed_budget')
+                save('history.json', history)
+                save('manifest.json', manifest)
+                if batch_number <= 2 and row != reference['history'][batch_number-1]:
+                    raise ValueError(f'Original batch {batch_number} did not reproduce exactly; no further batches allowed')
+                print(f'Batch {batch_number}/5: incumbent={best:.16g}; baseline_would_stop={baseline_would_stop}', flush=True)
+        baseline = reference['history'][-1]['incumbent']
+        result = {'analysis': 'HEBO stopping sensitivity, not Table 8 verification',
+                  'first_two_batches_exact': history[:2] == reference['history'],
+                  'objective_evaluations': manifest['optimizer_evaluations'],
+                  'new_objective_calls': manifest['new_objective_calls'], 'prior_calls_reused': 4,
+                  'total_actual_objective_calls_across_attempt_and_continuation': manifest['total_actual_objective_calls'], 'termination': 'exactly_five_batches_completed',
+                  'original_two_batch_incumbent': baseline, 'five_batch_incumbent': best,
+                  'absolute_training_loss_reduction': baseline-best,
+                  'relative_training_loss_reduction_percent': 100*(baseline-best)/baseline,
+                  'training_objective_improved': best < baseline, 'selected_threshold': best_threshold.tolist(),
+                  'known_lambda_zero_threshold_at_target_lambda': known,
+                  'gap_to_known_reference': best-known['objective_at_target_lambda'],
+                  'test_auc_computed': False, 'incumbent_trajectory': [r['incumbent'] for r in history]}
+        if manifest['optimizer_evaluations'] != 20 or manifest['new_objective_calls'] != 16 or manifest['total_actual_objective_calls'] != 20:
+            raise ValueError('Expected exactly 20 objective evaluations')
+        save('result.json', result)
+        print(json.dumps(result, indent=2), flush=True)
+        manifest['status'] = 'complete'
+    except BaseException as error:
+        manifest['status'], manifest['error'] = 'failed', repr(error)
+        raise
+    finally:
+        manifest['wall_seconds'] = time.perf_counter()-start
+        manifest['cpu_seconds'] = time.process_time()-cpu_start
+        if sys.platform == 'win32':
+            import ctypes
+            from ctypes import wintypes
+            class Counters(ctypes.Structure):
+                _fields_ = [('cb', wintypes.DWORD), ('PageFaultCount', wintypes.DWORD)] + [
+                    (k, ctypes.c_size_t) for k in ('PeakWorkingSetSize','WorkingSetSize','QuotaPeakPagedPoolUsage',
+                    'QuotaPagedPoolUsage','QuotaPeakNonPagedPoolUsage','QuotaNonPagedPoolUsage','PagefileUsage','PeakPagefileUsage')]
+            counters = Counters(); counters.cb = ctypes.sizeof(counters)
+            ctypes.windll.kernel32.GetCurrentProcess.restype = wintypes.HANDLE
+            ctypes.windll.psapi.GetProcessMemoryInfo.argtypes = [wintypes.HANDLE, ctypes.POINTER(Counters), wintypes.DWORD]
+            if ctypes.windll.psapi.GetProcessMemoryInfo(ctypes.windll.kernel32.GetCurrentProcess(), ctypes.byref(counters), counters.cb):
+                manifest['peak_working_set_bytes'] = counters.PeakWorkingSetSize
+        manifest['historical_outputs_unchanged'] = all(sha(ROOT/p) == h for p,h in preservation.items())
+        if 'original' in locals():
+            manifest['original_research_files_unchanged'] = all(sha(ROOT/r['path']).lower() == r['sha256'].lower() for r in original)
+        save('manifest.json', manifest)
+
+
+if __name__ == '__main__':
+    with (OUT/'warnings.jsonl').open('x', encoding='utf-8') as stream:
+        old_show = warnings.showwarning
+        def show(message, category, filename, lineno, file=None, line=None):
+            stream.write(json.dumps({'category': category.__name__, 'message': str(message), 'filename': filename, 'lineno': lineno})+'\n')
+            stream.flush()
+            old_show(message, category, filename, lineno, file, line)
+        warnings.showwarning = show
+        main()

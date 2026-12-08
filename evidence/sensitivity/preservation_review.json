@@ -1,0 +1,18 @@
+{
+  "all_preexisting_outputs_unchanged": true,
+  "changed_preexisting_outputs": [],
+  "continuation_inventory_mismatches": [
+    "reproduction\\outputs\\sensitivity_results_20261207_003918\\continuation.log"
+  ],
+  "explanation": "Continuation inventory includes its own live tee log outside its artifact subdirectory; that file is current-run output, not a historical artifact. The pre-experiment inventory excludes the entire new sensitivity directory and is the correct historical preservation check.",
+  "controlled_first_two_batches_exact": true,
+  "batches": 5,
+  "candidates": 20,
+  "candidate_threshold_range": [
+    0.30689980302443437,
+    0.32996734119340415
+  ],
+  "correctness_counts": {
+    "0.37037037037037035": 20
+  }
+}

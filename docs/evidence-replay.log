@@ -1,0 +1,23 @@
+{
+  "scope": "reconstructed single-cascade pilot; Table 8 remains inconclusive",
+  "cost_interval": [
+    17.478635199999992,
+    32.49578319999999
+  ],
+  "methods": {
+    "rt": {
+      "auc": 0.5703443820224718,
+      "correctness_area": 6.4522020042,
+      "integration_method": "exact_piecewise_linear",
+      "quadrature_error": null,
+      "unique_cost_count": 21
+    },
+    "bo": {
+      "auc": 0.5708112359550561,
+      "correctness_area": 6.4451911896,
+      "integration_method": "exact_piecewise_linear",
+      "quadrature_error": null,
+      "unique_cost_count": 145
+    }
+  }
+}

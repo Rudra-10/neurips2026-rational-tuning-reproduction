@@ -1,0 +1,17 @@
+usage: run.py [-h] --output OUTPUT [--seed SEED]
+              [--max-bo-batches MAX_BO_BATCHES]
+              [--subset-manifest SUBSET_MANIFEST]
+              {prepare,pilot}
+
+Offline reconstruction. Default command only audits and selects cached rows.
+
+positional arguments:
+  {prepare,pilot}
+
+options:
+  -h, --help            show this help message and exit
+  --output OUTPUT       New directory; existing directories are refused
+  --seed SEED
+  --max-bo-batches MAX_BO_BATCHES
+  --subset-manifest SUBSET_MANIFEST
+                        Reuse and verify an existing MedMCQA subset manifest

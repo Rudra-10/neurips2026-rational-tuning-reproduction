@@ -1,0 +1,34 @@
+"""Arithmetic-only diagnosis of the first-batch precision discrepancy."""
+import json
+from pathlib import Path
+import numpy as np
+import torch
+
+OUT = Path(__file__).resolve().parent
+ROOT = OUT.parents[2]
+SOURCE = ROOT/'reproduction/outputs/instrumented_pilot_20261206_234818/run'
+reference = json.loads((OUT/'original-two-batch-history.json').read_text())
+attempt = json.loads((OUT/'history.json').read_text())[0]
+lo, hi = reference['search_bounds'][0]
+unit = torch.quasirandom.SobolEngine(1, scramble=True, seed=reference['seed'] % 2**31).draw(4)
+
+def generate(cast):
+    lower, upper = torch.tensor([cast(lo)]), torch.tensor([cast(hi)])
+    return {'dtype': str(lower.dtype), 'thresholds': (unit*(upper-lower)+lower).double().numpy().tolist()}
+
+with np.load(SOURCE/'medmcqa_calibrated_arrays.npz') as arrays:
+    conf = arrays['train'][:, 0]
+equivalent = [bool(np.array_equal(conf <= old[0], conf <= new[0]))
+              for old, new in zip(attempt['thresholds'], reference['history'][0]['thresholds'])]
+report = {'cause': 'JSON reload changes numpy.float64 bounds to Python float; HEBO torch.tensor then infers float32 rather than float64',
+          'python_float_bounds': generate(float), 'numpy_float64_bounds': generate(np.float64),
+          'corrected_initialization_exact': generate(np.float64)['thresholds'] == reference['history'][0]['thresholds'],
+          'failed_attempt_matches_float32': generate(float)['thresholds'] == attempt['thresholds'],
+          'first_batch_training_routing_masks_equal': equivalent,
+          'first_batch_loss_and_metrics_equal': all(attempt[k] == reference['history'][0][k] for k in ('losses','incumbent','training_replay_metrics')),
+          'objective_evaluations_in_this_diagnosis': 0,
+          'loss_reuse_justification': 'Identical training routes, labels and mean costs imply identical deterministic loss; four cached values can be reused at corrected proposals without another score call.'}
+(OUT/'precision-diagnostic.json').write_text(json.dumps(report, indent=2))
+print(json.dumps(report, indent=2))
+if not report['corrected_initialization_exact'] or not report['failed_attempt_matches_float32'] or not all(equivalent) or not report['first_batch_loss_and_metrics_equal']:
+    raise ValueError('Precision diagnosis or route-equivalence check failed')

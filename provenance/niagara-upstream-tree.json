@@ -1,0 +1,204 @@
+﻿{
+    "sha":  "8f7299a5aa9e4af44feaf780356b24c304011abc",
+    "url":  "https://api.github.com/repos/mzelling/niagara/git/trees/8f7299a5aa9e4af44feaf780356b24c304011abc",
+    "tree":  [
+                 {
+                     "path":  ".gitignore",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "8a29495abb75416e8fa1fb016dd4706e8a9b3dd8",
+                     "size":  42,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/8a29495abb75416e8fa1fb016dd4706e8a9b3dd8"
+                 },
+                 {
+                     "path":  "README.md",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "1c52e56febdc404c9a290e12ea76206f735ccdac",
+                     "size":  1921,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/1c52e56febdc404c9a290e12ea76206f735ccdac"
+                 },
+                 {
+                     "path":  "niagara",
+                     "mode":  "040000",
+                     "type":  "tree",
+                     "sha":  "0642364c4a965d2123a3210bdd4bfb73c4498858",
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/trees/0642364c4a965d2123a3210bdd4bfb73c4498858"
+                 },
+                 {
+                     "path":  "niagara/__init__.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "ad2b4c8f658b85d7b12e2d92bc5cace8d713912a",
+                     "size":  619,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/ad2b4c8f658b85d7b12e2d92bc5cace8d713912a"
+                 },
+                 {
+                     "path":  "niagara/api_clients",
+                     "mode":  "040000",
+                     "type":  "tree",
+                     "sha":  "4550a9b5f63f1c6d6f8e0385b760081247076110",
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/trees/4550a9b5f63f1c6d6f8e0385b760081247076110"
+                 },
+                 {
+                     "path":  "niagara/api_clients/__init__.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "2bdf966df0e4c41f8c177fb08d03abcbf083d52f",
+                     "size":  209,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/2bdf966df0e4c41f8c177fb08d03abcbf083d52f"
+                 },
+                 {
+                     "path":  "niagara/api_clients/anthropic_client.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "f0e60ac7f4b108fb04b4e15e655e66d68eafc56d",
+                     "size":  2458,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/f0e60ac7f4b108fb04b4e15e655e66d68eafc56d"
+                 },
+                 {
+                     "path":  "niagara/api_clients/api_client.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "3a8ac9c9539c3549ff8be1aee816c80e2a278812",
+                     "size":  3988,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/3a8ac9c9539c3549ff8be1aee816c80e2a278812"
+                 },
+                 {
+                     "path":  "niagara/api_clients/fireworks_client.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "a4474dc1486fff8c1ddae8845192677fc5696554",
+                     "size":  3211,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/a4474dc1486fff8c1ddae8845192677fc5696554"
+                 },
+                 {
+                     "path":  "niagara/api_clients/openai_client.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "d5fd1658b5470c29289000df662ebe4335fc3ccc",
+                     "size":  2723,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/d5fd1658b5470c29289000df662ebe4335fc3ccc"
+                 },
+                 {
+                     "path":  "niagara/api_clients/together_client.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "0bd0d0ad44171aeba42a47cdad75ed0f9a14edcf",
+                     "size":  3662,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/0bd0d0ad44171aeba42a47cdad75ed0f9a14edcf"
+                 },
+                 {
+                     "path":  "niagara/chain.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "f7366df020316d7f12f0c67034b05a4fb4d18975",
+                     "size":  34153,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/f7366df020316d7f12f0c67034b05a4fb4d18975"
+                 },
+                 {
+                     "path":  "niagara/confidence_calibrators.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "dd61845c86bfce45ef043730edaef68494bf21c0",
+                     "size":  15267,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/dd61845c86bfce45ef043730edaef68494bf21c0"
+                 },
+                 {
+                     "path":  "niagara/confidence_signals.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "96526af782bddf35f7494dfaa2f57b6387a27c2f",
+                     "size":  8969,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/96526af782bddf35f7494dfaa2f57b6387a27c2f"
+                 },
+                 {
+                     "path":  "niagara/confidence_transformations.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "f0d0d300461fc60919148a37a163e69f4312a8e8",
+                     "size":  3535,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/f0d0d300461fc60919148a37a163e69f4312a8e8"
+                 },
+                 {
+                     "path":  "niagara/custom_types.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "c9c9cf5b01de2015598d2dcb90106dd1ad59d8d8",
+                     "size":  713,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/c9c9cf5b01de2015598d2dcb90106dd1ad59d8d8"
+                 },
+                 {
+                     "path":  "niagara/exceptions.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "41851935452f69102a735dad8980052aae3cbb53",
+                     "size":  520,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/41851935452f69102a735dad8980052aae3cbb53"
+                 },
+                 {
+                     "path":  "niagara/model.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "59df8c2dc93913ba444ef89d5083a2535acd67eb",
+                     "size":  4453,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/59df8c2dc93913ba444ef89d5083a2535acd67eb"
+                 },
+                 {
+                     "path":  "niagara/models.json",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "c169f778a4100c35019738b285582b480b470a03",
+                     "size":  2980,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/c169f778a4100c35019738b285582b480b470a03"
+                 },
+                 {
+                     "path":  "niagara/probabilistic_modeling",
+                     "mode":  "040000",
+                     "type":  "tree",
+                     "sha":  "5323eb78e6aec4b5985f6a65d7f956b75cca39ad",
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/trees/5323eb78e6aec4b5985f6a65d7f956b75cca39ad"
+                 },
+                 {
+                     "path":  "niagara/probabilistic_modeling/__init__.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+                     "size":  0,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+                 },
+                 {
+                     "path":  "niagara/probabilistic_modeling/marginals.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "71c90318907528fa73434fa3230d05a0a2372755",
+                     "size":  11913,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/71c90318907528fa73434fa3230d05a0a2372755"
+                 },
+                 {
+                     "path":  "niagara/probabilistic_modeling/optimize_cascade.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "1f5961c5aa5fd34abd77916ce83b4d7940ee9b1b",
+                     "size":  76045,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/1f5961c5aa5fd34abd77916ce83b4d7940ee9b1b"
+                 },
+                 {
+                     "path":  "niagara/utils.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "3e1935d59533a507bbe4a729f7d394450d011b0e",
+                     "size":  2371,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/3e1935d59533a507bbe4a729f7d394450d011b0e"
+                 },
+                 {
+                     "path":  "pyproject.toml",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "5fc5f3e7c2ee659e59a53282b119f9bcb7591753",
+                     "size":  705,
+                     "url":  "https://api.github.com/repos/mzelling/niagara/git/blobs/5fc5f3e7c2ee659e59a53282b119f9bcb7591753"
+                 }
+             ],
+    "truncated":  false
+}

@@ -1,0 +1,11 @@
+﻿# Final publication audit, 2026-12-08
+
+Independent-code MIT license: Copyright (c) 2026 Rudra Limbachiya. See LICENSE_SCOPE.md at project root. All 15 current Python files (including tests and the release audit utility) and eight archived Python source snapshots are inventoried in provenance/SOURCE_AUDIT.json. No third-party implementation is bundled; paper/protocol adaptations and external function loading are explicitly distinguished from independently authored expression.
+
+Niagara: version 0.1.0, https://github.com/mzelling/niagara.git, commit 8f7299a5aa9e4af44feaf780356b24c304011abc, established from saved environment/direct-URL records. Pinned upstream metadata declares only a BSD classifier, not exact terms. Upstream tree and README checks do not supply a license grant. Do not redistribute Niagara or assert a particular BSD variant without clarification. Upstream author implementation/caches likewise remain excluded pending permission. This uncertainty is not resolved by MIT licensing our own code.
+
+Checks: 25 tests ran, 24 passed, one external-cache test skipped. Saved AUC replay matched historical results. Syntax, Markdown file links, expected entry points, CLI help and recognized secret/personal-path patterns passed. Evidence hashes are unchanged. No optimization, installation, commit, remote or push occurred. The full proposed file list is WOULD_TRACK.txt; this is a simulation of repository .gitignore rules, not an actual Git index/global-excludes check. No ignored files were present. Token pattern scanning is not a guarantee against all sensitive content.
+
+Fresh installation, clone/checkout workflow, POSIX/Git Bash commands and portable optimization/diagnostic commands were not fully executed. See ../COMMAND_VALIDATION.md. Table 8 remains inconclusive. No dependency source, original research implementation, raw datasets, fitted checkpoints or private environments are included.
+
+Preparation failure retained: the first new release-audit invocation stopped before tests because PowerShell UTF-8 output inserted a BOM and ast.parse rejected U+FEFF in the newly created audit utility. The utility was saved as UTF-8 without BOM and checks then passed. This packaging issue did not change scientific results or historical files.

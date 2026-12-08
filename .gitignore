@@ -1,0 +1,41 @@
+# Private external sources, data, environment and newly generated runs
+external/
+outputs/
+private_artifacts/
+.venv*/
+venv*/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.uv-cache/
+.cache/
+node_modules/
+# Credentials and host state
+.env
+.env.*
+.aws/
+.ssh/
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+# Raw data and fitted/binary state are deliberately not redistributed
+*.pkl
+*.pickle
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.parquet
+*.arrow
+*.whl
+*.zip
+.DS_Store
+Thumbs.db
+desktop.ini

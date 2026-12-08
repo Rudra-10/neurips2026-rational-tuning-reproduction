@@ -1,0 +1,8 @@
+Pinned Niagara metadata facts (not a vendored source copy).
+Source: https://raw.githubusercontent.com/mzelling/niagara/8f7299a5aa9e4af44feaf780356b24c304011abc/pyproject.toml
+Name: Niagara
+Version: 0.1.0
+Requires-Python: >=3.9
+Classifier: License :: OSI Approved :: BSD License
+No explicit project license text or BSD variant is specified.
+No LICENSE/COPYING/NOTICE file appears in the complete pinned tree.

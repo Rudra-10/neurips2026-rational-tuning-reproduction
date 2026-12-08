@@ -1,0 +1,280 @@
+{
+  "purpose": "public aggregate evidence and independently written execution-source provenance",
+  "not_included": "questions, answers, individual labels/confidences, fitted models, original code/data, machine environments",
+  "redaction": "personal host paths replaced by placeholders; source hashes refer to original private files, publication hashes refer to sanitized copies",
+  "artifacts": [
+    {
+      "source_relative": "reproduction/outputs/instrumented_pilot_20261206_234818/run/medmcqa_cascade_0_1.json",
+      "source_sha256": "70c4fa10da3dfbe08a6321e942d45d674f8c4ce1dd8b11a139656f9343d75672",
+      "publication_file": "evidence/pilot/record.json",
+      "publication_sha256": "70c4fa10da3dfbe08a6321e942d45d674f8c4ce1dd8b11a139656f9343d75672",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/instrumented_pilot_20261206_234818/run/medmcqa_subset.json",
+      "source_sha256": "77ea14f2c348f37e171fabc03624945dfceac1f3de8343f28a4a3047595ead3e",
+      "publication_file": "evidence/pilot/subset.json",
+      "publication_sha256": "77ea14f2c348f37e171fabc03624945dfceac1f3de8343f28a4a3047595ead3e",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/instrumented_pilot_20261206_234818/run/manifest.json",
+      "source_sha256": "48ee9236f954075cda0a48671a46d27ac429456bcdf5b0ad7da063c3b265931f",
+      "publication_file": "evidence/pilot/manifest.json",
+      "publication_sha256": "8f80e92b612c1eb5fca9b96094082ebf5312e94deb406c58b482466b4f7c471b",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/instrumented_pilot_20261206_234818/run/medmcqa_0_1_rt_diagnostics.json",
+      "source_sha256": "2393aa9eae51c663a93c3b2b8faec5eebc57d456ad3a24b46e352fa9bd873b32",
+      "publication_file": "evidence/pilot/rt_diagnostics.json",
+      "publication_sha256": "2393aa9eae51c663a93c3b2b8faec5eebc57d456ad3a24b46e352fa9bd873b32",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/instrumented_pilot_20261206_234818/run/medmcqa_0_1_rt_objective.jsonl",
+      "source_sha256": "5e69371999e1fa21cf042d5007c3e7183ce115a47f97c5923176ce1c6ab0398c",
+      "publication_file": "evidence/pilot/rt_objective.jsonl",
+      "publication_sha256": "5e69371999e1fa21cf042d5007c3e7183ce115a47f97c5923176ce1c6ab0398c",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/instrumented_pilot_20261206_234818/run/medmcqa_fit_warnings.jsonl",
+      "source_sha256": "0ba39589f048ce93f1ae19b04db3106ff4d8e5e4e34cbf03bcd66aa9843aaceb",
+      "publication_file": "evidence/pilot/fit_warnings.jsonl",
+      "publication_sha256": "7d540e5682075331190cf16b62640af50409114aa726a153c9a3590c687bc855",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/instrumented_pilot_20261206_234818/pilot.log",
+      "source_sha256": "2da4c58301cd59fb4620165dac41182930de78b630d74cf495cedef97dc99f09",
+      "publication_file": "evidence/pilot/pilot.log",
+      "publication_sha256": "8c9b3ead3ca3ba630565126f6e6987b6f5a40c0664dadc5623c1db5cde618083",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/instrumented_pilot_20261206_234818/comparison.json",
+      "source_sha256": "454752d2c1818f9fead2ded0d9820296cb51662e39c814366265be87edb4f271",
+      "publication_file": "evidence/pilot/comparison.json",
+      "publication_sha256": "2a3a8fab13af421e37967e52335381873f32852805a2efaf40b3ffb3d13d0573",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/instrumented_pilot_20261206_234818/reconstruction-tests-final.log",
+      "source_sha256": "6308000e2c838b36554af7813e3022d783570d6dd7985e2f532f0b723713e658",
+      "publication_file": "evidence/tests/reconstruction-original.log",
+      "publication_sha256": "6308000e2c838b36554af7813e3022d783570d6dd7985e2f532f0b723713e658",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/instrumented_pilot_20261206_234818/instrumentation-tests-final.log",
+      "source_sha256": "71734fbab8120c03b6e830c2f89f3414194f6023e248fd879d6b7c0d662547f7",
+      "publication_file": "evidence/tests/instrumentation-original.log",
+      "publication_sha256": "71734fbab8120c03b6e830c2f89f3414194f6023e248fd879d6b7c0d662547f7",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/instrumented_pilot_20261206_234818/auc-tests-final.log",
+      "source_sha256": "01e0d7669e01dfea76757dd6d2c0f4aee10bf3f2a67cea3b966d2efa37134f82",
+      "publication_file": "evidence/tests/auc-original.log",
+      "publication_sha256": "01e0d7669e01dfea76757dd6d2c0f4aee10bf3f2a67cea3b966d2efa37134f82",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/pilot_20261206/pilot.log",
+      "source_sha256": "2d45e89ebafad96f4b3ce88cebda2df6c8b831c0ece23605c60abd1908a9f527",
+      "publication_file": "evidence/failed_attempts/auc_integration_failure.log",
+      "publication_sha256": "e8c6e00eb355ed7066c98f87f833a2db6d1f8bd1f45956448a96717aa8e95f7a",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/pilot_20261206/run/manifest.json",
+      "source_sha256": "3caa4e9e21676d26a73f136cf95393b0e01e69a5d2d0c7f90cf25b87a26ff06e",
+      "publication_file": "evidence/failed_attempts/auc_failure_manifest.json",
+      "publication_sha256": "0470f845df6fe5019042fc08d1afdd988c5ff6cc3a0daaa13c0a5b7b8e9a0fc5",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/pilot_20261206/dependency-resolution-constrained.log",
+      "source_sha256": "e417e9250366f6cc6392e676aeaa942961aaa49ca6d371519b67800e683c6008",
+      "publication_file": "evidence/failed_attempts/dependency_resolution_failure.log",
+      "publication_sha256": "e595caa0c7a06ed1e2179ac747d53e07be0e0f194ddcf8f12642f8c9d84551c2",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/pilot_preflight_2026-12-06.txt",
+      "source_sha256": "69b893b888acf1bba80256400be41f7b443efe4ea6257b1a10f0e082a29813cd",
+      "publication_file": "evidence/failed_attempts/python_preflight_failure.txt",
+      "publication_sha256": "767a4c49f3fb766d818429c0775c8e03f3807b253eb7cc39354e23cb4238e516",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/auc_review_20261206/validation.json",
+      "source_sha256": "86b11280813da0ff2858bc6b56a44186db9b67993414bb49ed59c3dc6cbe38fb",
+      "publication_file": "evidence/auc_validation.json",
+      "publication_sha256": "86b11280813da0ff2858bc6b56a44186db9b67993414bb49ed59c3dc6cbe38fb",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/sensitivity_results_20261207_003918/controlled_continuation/history.json",
+      "source_sha256": "79526b715ffeeca667c33581790a6cd7ae5edacc41be4841e6ea96da39585dbc",
+      "publication_file": "evidence/sensitivity/history.json",
+      "publication_sha256": "79526b715ffeeca667c33581790a6cd7ae5edacc41be4841e6ea96da39585dbc",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/sensitivity_results_20261207_003918/controlled_continuation/result.json",
+      "source_sha256": "103d286ffbbb0fc70b2338dbc5f9d722e5177bf67bf8ddbafeb6f560492ab04e",
+      "publication_file": "evidence/sensitivity/result.json",
+      "publication_sha256": "103d286ffbbb0fc70b2338dbc5f9d722e5177bf67bf8ddbafeb6f560492ab04e",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/sensitivity_results_20261207_003918/controlled_continuation/configuration.json",
+      "source_sha256": "53568a212f1ec1afe6eec56604e0c562a83cc39ea5db7fc1c563b76501a18f56",
+      "publication_file": "evidence/sensitivity/configuration.json",
+      "publication_sha256": "53568a212f1ec1afe6eec56604e0c562a83cc39ea5db7fc1c563b76501a18f56",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/sensitivity_results_20261207_003918/controlled_continuation/manifest.json",
+      "source_sha256": "712a854eecb61ba2d3886ee22b1bc47b12c86f99ce2b23e8f7a3af2f1d44ea7b",
+      "publication_file": "evidence/sensitivity/manifest.json",
+      "publication_sha256": "712a854eecb61ba2d3886ee22b1bc47b12c86f99ce2b23e8f7a3af2f1d44ea7b",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/sensitivity_results_20261207_003918/controlled_continuation/events.jsonl",
+      "source_sha256": "1c1d9b231ab1312d6049cc02520c40beccc1156a0de42b9fff970a3136073454",
+      "publication_file": "evidence/sensitivity/events.jsonl",
+      "publication_sha256": "1c1d9b231ab1312d6049cc02520c40beccc1156a0de42b9fff970a3136073454",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/sensitivity_results_20261207_003918/continuation.log",
+      "source_sha256": "7dc2951d5f38776394e7191b53dd7692a2d0aa59aeb853a7a4d733e2126f83c6",
+      "publication_file": "evidence/sensitivity/continuation.log",
+      "publication_sha256": "7dc2951d5f38776394e7191b53dd7692a2d0aa59aeb853a7a4d733e2126f83c6",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/sensitivity_results_20261207_003918/precision-diagnostic.json",
+      "source_sha256": "e0587d2edd075046f37919e9bc1c2d40a9c49304e0dd63dd59b270e703a50127",
+      "publication_file": "evidence/failed_attempts/precision_diagnostic.json",
+      "publication_sha256": "e0587d2edd075046f37919e9bc1c2d40a9c49304e0dd63dd59b270e703a50127",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/sensitivity_results_20261207_003918/manifest.json",
+      "source_sha256": "327e7d977af4a2ae436dca6fc23b51e2a25be1505d456fb3f626facc1b0618bc",
+      "publication_file": "evidence/failed_attempts/float32_manifest.json",
+      "publication_sha256": "327e7d977af4a2ae436dca6fc23b51e2a25be1505d456fb3f626facc1b0618bc",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/sensitivity_results_20261207_003918/history.json",
+      "source_sha256": "694748b51d890c3a5b93a9319523d5d1095ec85744f9a99141506b986a0ccb9d",
+      "publication_file": "evidence/failed_attempts/float32_history.json",
+      "publication_sha256": "694748b51d890c3a5b93a9319523d5d1095ec85744f9a99141506b986a0ccb9d",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/sensitivity_results_20261207_003918/experiment.log",
+      "source_sha256": "3965a678dc5e1cc3d8840c7e80d8d3416f25658961ec79558762e50775f1121e",
+      "publication_file": "evidence/failed_attempts/float32_attempt.log",
+      "publication_sha256": "80f4220b6fd860469dd50646a862161f8d0e41d10151351992febcb7734050e0",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/sensitivity_results_20261207_003918/preservation-and-prefix-verification.json",
+      "source_sha256": "e80d9c34ca73457b0aa667cb82d31dbbd11addc22fe13e95f946d386620e2d6e",
+      "publication_file": "evidence/sensitivity/preservation_review.json",
+      "publication_sha256": "e80d9c34ca73457b0aa667cb82d31dbbd11addc22fe13e95f946d386620e2d6e",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/hebo_discrepancy_diagnostic_20261207/upper-bound-result.json",
+      "source_sha256": "2b3be2437e30bab54f6bca50a028c7ca38e16489d222f588c95d2eaf6a2f5333",
+      "publication_file": "evidence/upper_bound/result.json",
+      "publication_sha256": "ab7a2d0af3f47edecdb334e5f8a0ae5cd97e8a55c6c87e247a7610956d6cb54d",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/hebo_discrepancy_diagnostic_20261207/findings.json",
+      "source_sha256": "29e42f2e32cab32ab06e7f6efec73eac54c1ce6ef0247df2707ed99577fa7dc9",
+      "publication_file": "evidence/diagnostic/findings.json",
+      "publication_sha256": "cb671154a727d9c5a90b17097b9baddfc92fd261e1031ddc98331eb67244d66c",
+      "publication_copy": "sanitized; not byte-identical to private archive; individual routing-row identifiers removed"
+    },
+    {
+      "source_relative": "reproduction/outputs/hebo_discrepancy_diagnostic_20261207/all-20-candidates.csv",
+      "source_sha256": "d6bdefeeb9f8e501fdc32288b54dc30c3b43adbd743410b87ee059120a1ebe14",
+      "publication_file": "evidence/diagnostic/all-20-candidates.csv",
+      "publication_sha256": "d6bdefeeb9f8e501fdc32288b54dc30c3b43adbd743410b87ee059120a1ebe14",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/instrumented_pilot_20261206_234818/run/source_snapshot/run.py",
+      "source_sha256": "e9d1ed447cfe4534f2955f3c76dfd63a508f9048fffac0a384abbb78758fa04f",
+      "publication_file": "provenance/executed_independent_sources/run.py.txt",
+      "publication_sha256": "10b7a2054a693bd767849ccec74e17b67c8d054b6bb3bafa52e883cef098859c",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/instrumented_pilot_20261206_234818/run/source_snapshot/cache.py",
+      "source_sha256": "db5aca856ce0682000ac368ab52baa16e7e63164e5bdd323295c38c2e9d6bb2b",
+      "publication_file": "provenance/executed_independent_sources/cache.py.txt",
+      "publication_sha256": "7f2e721372fe53cb8599d2f4f3af44eab87a643cdbac04394825584408debe5f",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/instrumented_pilot_20261206_234818/run/source_snapshot/auc.py",
+      "source_sha256": "cc29b03966bf76e33c0e05aa936dd38ce2fead390723fe169e8fd4d1a9244125",
+      "publication_file": "provenance/executed_independent_sources/auc.py.txt",
+      "publication_sha256": "6f6b3aaa580536f6d89f13e8b42e7a31b863b564550186571abb60ca309a3b8f",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/instrumented_pilot_20261206_234818/run/source_snapshot/instrumentation.py",
+      "source_sha256": "0801fd3926b75376f15685e92835914bd81bf1280bf43a572bdfa401fca4c444",
+      "publication_file": "provenance/executed_independent_sources/instrumentation.py.txt",
+      "publication_sha256": "866dc73868346d3972b491be59ab5e4b963a6c2c48ed2497d512cf2658e2453d",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/instrumented_pilot_20261206_234818/run/source_snapshot/offline_pilot.py",
+      "source_sha256": "f75f216fe6f4a28c08f06d0dd81d255906cbc7cb2c5c5e331dce292f7f707da3",
+      "publication_file": "provenance/executed_independent_sources/offline_pilot.py.txt",
+      "publication_sha256": "133fde775e26662d67bd0a6ad4d6bae899881ece3e36c37b16ceb123edfe0feb",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/sensitivity_results_20261207_003918/experiment.py",
+      "source_sha256": "c9e60b66ed4f948b5bcae8e319dab48d73a9825fc9fb963a74578a60133d0714",
+      "publication_file": "provenance/executed_independent_sources/sensitivity_experiment.py.txt",
+      "publication_sha256": "51d94a79f005b3f68e79168561fb4ee91172cbb7d768e5590f6b49ac0069ef9a",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/sensitivity_results_20261207_003918/continuation.py",
+      "source_sha256": "06f29e23b28fb5f2de03bb57f0e88b379c9bc8b54a1cb8d5eb2b3fe562134334",
+      "publication_file": "provenance/executed_independent_sources/sensitivity_continuation.py.txt",
+      "publication_sha256": "06f29e23b28fb5f2de03bb57f0e88b379c9bc8b54a1cb8d5eb2b3fe562134334",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/sensitivity_results_20261207_003918/precision_diagnostic.py",
+      "source_sha256": "b60d8ec6fe7465f2243e1ef1723e737bc23fd089de3784f48fb74d8ad82424d0",
+      "publication_file": "provenance/executed_independent_sources/sensitivity_precision_diagnostic.py.txt",
+      "publication_sha256": "a2c3203facca2467e76cdb6d993eb73a1d4657a85d6765e533d84e01043d583c",
+      "publication_copy": "sanitized; not byte-identical to private archive"
+    },
+    {
+      "source_relative": "reproduction/outputs/instrumented_pilot_20261206_234818/run/medmcqa_audit.json",
+      "source_sha256": "dc6b411f6395801d57e64116b351ade75295a9097309392d8c2106b04876da67",
+      "publication_file": "evidence/pilot/cache_audit.json",
+      "publication_sha256": "dc6b411f6395801d57e64116b351ade75295a9097309392d8c2106b04876da67",
+      "publication_copy": "aggregate cache counts/hashes; no raw data"
+    }
+  ]
+}

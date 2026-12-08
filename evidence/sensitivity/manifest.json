@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "scope": "one MedMCQA [0,1], lambda=1e-10, training only",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "experiment_sha256": "06f29e23b28fb5f2de03bb57f0e88b379c9bc8b54a1cb8d5eb2b3fe562134334",
+  "no_network": true,
+  "optimizer_evaluations": 20,
+  "new_objective_calls": 16,
+  "prior_objective_calls_reused": 4,
+  "total_actual_objective_calls": 20,
+  "author_commit": "0d9c8610de48960420ec2352855555a8c1e2c52f",
+  "wall_seconds": 79.91763910005102,
+  "cpu_seconds": 61.75,
+  "peak_working_set_bytes": 497946624,
+  "historical_outputs_unchanged": false,
+  "original_research_files_unchanged": true
+}

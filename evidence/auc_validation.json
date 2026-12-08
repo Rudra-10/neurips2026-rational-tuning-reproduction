@@ -1,0 +1,151 @@
+{
+  "metric_status": "validated",
+  "pilot_acceptance": "not_changed_original_manifest_preserved",
+  "scope": "saved MedMCQA [0,1] curves only; no fitting or optimization",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "numpy": "1.24.4",
+  "scipy": "1.12.0",
+  "metric_source_sha256": "cc29b03966bf76e33c0e05aa936dd38ce2fead390723fe169e8fd4d1a9244125",
+  "review_source_sha256": "52fb5775a7f4857eb7020f7590ed64f569c86ebbb14d64cda8eb0d4e91c99265",
+  "bounds_dollars_per_million_queries": [
+    17.478635199999992,
+    32.49578319999999
+  ],
+  "bounds_dollars_per_query": [
+    1.747863519999999e-05,
+    3.249578319999999e-05
+  ],
+  "metrics": {
+    "rt": {
+      "auc": 0.5703443820224718,
+      "correctness_area": 6.4522020042,
+      "integration_method": "exact_piecewise_linear",
+      "quadrature_error": null,
+      "unique_cost_count": 21
+    },
+    "bo": {
+      "auc": 0.5708112359550561,
+      "correctness_area": 6.4451911896,
+      "integration_method": "exact_piecewise_linear",
+      "quadrature_error": null,
+      "unique_cost_count": 145
+    }
+  },
+  "methods": {
+    "rt": {
+      "samples": 37,
+      "unique_costs": 21,
+      "identical_duplicate_rows_removed": 16,
+      "raw_input_sorted_nondecreasing": false,
+      "conflicting_duplicate_costs": 0,
+      "finite_and_valid": true,
+      "strictly_increasing_after_canonicalization": true,
+      "minimum_positive_cost_spacing": 0.2024784000000004,
+      "interior_breakpoints": 19,
+      "no_extrapolation": true,
+      "ordinary_quad": {
+        "correctness_area": 6.452202303382978,
+        "auc": 0.5703443620997157,
+        "reported_area_error": 3.520918157026361e-05,
+        "evaluations": 2457,
+        "subintervals": 59,
+        "warning": "The occurrence of roundoff error is detected, which prevents \n  the requested tolerance from being achieved.  The error may be \n  underestimated."
+      },
+      "author_raw_duplicate_quad": {
+        "correctness_area": 6.452202303382978,
+        "auc": 0.5703443620997157,
+        "reported_area_error": 3.520918157026361e-05,
+        "evaluations": 2457,
+        "subintervals": 59,
+        "warning": "The occurrence of roundoff error is detected, which prevents \n  the requested tolerance from being achieved.  The error may be \n  underestimated."
+      },
+      "segment_aware_quad": {
+        "correctness_area": 6.452202004200001,
+        "auc": 0.5703443820224718,
+        "reported_area_error": 7.163383224595421e-14,
+        "evaluations": 420,
+        "subintervals": 20,
+        "warning": null
+      },
+      "normalized_axis_quad": {
+        "correctness_area": 0.4296556379002845,
+        "auc": 0.5703443620997155,
+        "reported_area_error": 2.344598426586893e-06,
+        "evaluations": 2457,
+        "subintervals": 59,
+        "warning": "The occurrence of roundoff error is detected, which prevents \n  the requested tolerance from being achieved.  The error may be \n  underestimated."
+      },
+      "absolute_auc_difference_from_quad": 1.9922756111512285e-08
+    },
+    "bo": {
+      "samples": 185,
+      "unique_costs": 145,
+      "identical_duplicate_rows_removed": 40,
+      "raw_input_sorted_nondecreasing": false,
+      "conflicting_duplicate_costs": 0,
+      "finite_and_valid": true,
+      "strictly_increasing_after_canonicalization": true,
+      "minimum_positive_cost_spacing": 0.01687319999999559,
+      "interior_breakpoints": 134,
+      "no_extrapolation": true,
+      "ordinary_quad": {
+        "correctness_area": 6.445191045481178,
+        "auc": 0.5708112455520064,
+        "reported_area_error": 0.00015473749703445207,
+        "evaluations": 8379,
+        "subintervals": 200,
+        "warning": "The maximum number of subdivisions (200) has been achieved.\n  If increasing the limit yields no improvement it is advised to analyze \n  the integrand in order to determine the difficulties.  If the position of a \n  local difficulty can be determined (singularity, discontinuity) one will \n  probably gain from splitting up the interval and calling the integrator \n  on the subranges.  Perhaps a special-purpose integrator should be used."
+      },
+      "author_raw_duplicate_quad": {
+        "correctness_area": 6.445191045481178,
+        "auc": 0.5708112455520064,
+        "reported_area_error": 0.00015473749703445207,
+        "evaluations": 8379,
+        "subintervals": 200,
+        "warning": "The maximum number of subdivisions (200) has been achieved.\n  If increasing the limit yields no improvement it is advised to analyze \n  the integrand in order to determine the difficulties.  If the position of a \n  local difficulty can be determined (singularity, discontinuity) one will \n  probably gain from splitting up the interval and calling the integrator \n  on the subranges.  Perhaps a special-purpose integrator should be used."
+      },
+      "segment_aware_quad": {
+        "correctness_area": 6.4451911895999965,
+        "auc": 0.5708112359550563,
+        "reported_area_error": 7.155599656805119e-14,
+        "evaluations": 2835,
+        "subintervals": 135,
+        "warning": null
+      },
+      "normalized_axis_quad": {
+        "correctness_area": 0.4291887544479934,
+        "auc": 0.5708112455520066,
+        "reported_area_error": 1.0304053541592463e-05,
+        "evaluations": 8379,
+        "subintervals": 200,
+        "warning": "The maximum number of subdivisions (200) has been achieved.\n  If increasing the limit yields no improvement it is advised to analyze \n  the integrand in order to determine the difficulties.  If the position of a \n  local difficulty can be determined (singularity, discontinuity) one will \n  probably gain from splitting up the interval and calling the integrator \n  on the subranges.  Perhaps a special-purpose integrator should be used."
+      },
+      "absolute_auc_difference_from_quad": 9.596950234502799e-09
+    }
+  },
+  "original_files_verified_unchanged": 60,
+  "historical_pilot_artifacts_verified_unchanged": 20,
+  "historical_pilot_artifact_hashes": {
+    "reproduction\\outputs\\pilot_20261206\\auc-diagnostics.log": "ddfc7475b5f25bb63587cbe5bc207eb0b5a0cdc0ded83ab551b27735c0f48e6a",
+    "reproduction\\outputs\\pilot_20261206\\commands.txt": "ea4ae11c2809bb5beff5853537ef17a615fb20fcbedc1814ffa9e327529dd561",
+    "reproduction\\outputs\\pilot_20261206\\dependency-resolution-constrained-v2.log": "d0cf5e94f4cccf9342e1876b1a84f19e966c63d4d205a2a5118061f587843648",
+    "reproduction\\outputs\\pilot_20261206\\dependency-resolution-constrained.log": "e417e9250366f6cc6392e676aeaa942961aaa49ca6d371519b67800e683c6008",
+    "reproduction\\outputs\\pilot_20261206\\dependency-resolution.log": "8a8a7fbc406d8457dbf8f15c1b4c649e253ed6f6cac47bbd359d253b46c7502a",
+    "reproduction\\outputs\\pilot_20261206\\install.log": "01b0f556721db08e8ff3aff14589577c0b8a89d5682b55c6705cf35356f81097",
+    "reproduction\\outputs\\pilot_20261206\\numerical-tests.log": "051bae42f9279cf0c4d166965bbce9a3e34d337de115c08d594d89b8b3aac5cf",
+    "reproduction\\outputs\\pilot_20261206\\original-hashes-before.json": "cc98871f31635f35eccadd903cfe7dd9314686c7f182ed0252a0daa46206c882",
+    "reproduction\\outputs\\pilot_20261206\\original-hashes-verification.json": "f4e9b1b9833adc49606c09b2935e4f75c3e1ca3c28e625549e7d3c630dcc2e70",
+    "reproduction\\outputs\\pilot_20261206\\packages.freeze.txt": "17de281795ff1b491203a4b65a9357d5efad4246da13f0a9f9928cc495f05dd3",
+    "reproduction\\outputs\\pilot_20261206\\pilot.log": "2d45e89ebafad96f4b3ce88cebda2df6c8b831c0ece23605c60abd1908a9f527",
+    "reproduction\\outputs\\pilot_20261206\\pip-check.log": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf",
+    "reproduction\\outputs\\pilot_20261206\\requirements.lock.txt": "b98179a3f5442dc93374f1a1654d9e6484d9ec182fc01a871ce96740f2577b7e",
+    "reproduction\\outputs\\pilot_20261206\\RESULT.txt": "c01d74735e3945f78c33ffbca148bb6acde860f25b455b303fb6bbfab393cc2c",
+    "reproduction\\outputs\\pilot_20261206\\uv-resolution.log": "09f152147564fab19c76f26714aacd87b1fd7612e341c64cb57db9788940166c",
+    "reproduction\\outputs\\pilot_20261206\\run\\auc-diagnostics.json": "5c13f034f7b46f44f080f50f0beb227d91666a690e4019081c1656a86be55f50",
+    "reproduction\\outputs\\pilot_20261206\\run\\manifest.json": "3caa4e9e21676d26a73f136cf95393b0e01e69a5d2d0c7f90cf25b87a26ff06e",
+    "reproduction\\outputs\\pilot_20261206\\run\\medmcqa_audit.json": "dc6b411f6395801d57e64116b351ade75295a9097309392d8c2106b04876da67",
+    "reproduction\\outputs\\pilot_20261206\\run\\medmcqa_cascade_0_1.json": "a295a5b4b749060d70bd7563f0673faed63927442d2c9a89a1bd793c701ea01c",
+    "reproduction\\outputs\\pilot_20261206\\run\\medmcqa_subset.json": "77ea14f2c348f37e171fabc03624945dfceac1f3de8343f28a4a3047595ead3e"
+  }
+}

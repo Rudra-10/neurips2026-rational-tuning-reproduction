@@ -1,0 +1,10 @@
+test_complete_cascade_set (__main__.CacheContracts.test_complete_cascade_set) ... ok
+test_selection_and_known_cache_anomalies (__main__.CacheContracts.test_selection_and_known_cache_anomalies) ... ok
+test_conflicting_duplicate_cost_fails (__main__.MetricContracts.test_conflicting_duplicate_cost_fails) ... ok
+test_incomplete_summary_has_no_p_value (__main__.MetricContracts.test_incomplete_summary_has_no_p_value) ... ok
+test_known_area_and_unit_invariance (__main__.MetricContracts.test_known_area_and_unit_invariance) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 5.500s
+
+OK

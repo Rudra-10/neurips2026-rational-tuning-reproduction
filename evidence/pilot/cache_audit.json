@@ -1,0 +1,41 @@
+{
+  "train": {
+    "rows": 300,
+    "shape": [
+      300,
+      5
+    ],
+    "sha256": "86b3a9966f40b89c9d1dd6cb0f85f1fe505641a9e7b9aae89192a32708cd7e9e",
+    "source_sha256": "878e5247e86c6cd5ea6e0d2a2b00155e06aa26ff04362a66b8ecd03fab19623e",
+    "response_references": 1500,
+    "distinct_responses": 300,
+    "duplicate_prompt_groups": [],
+    "correct_counts": [
+      127,
+      199,
+      204,
+      269,
+      274
+    ]
+  },
+  "test": {
+    "rows": 1000,
+    "shape": [
+      1000,
+      5
+    ],
+    "sha256": "37efd0b3a617633c57306b36fc6eade981bf23412fab4a7bd86d9d3e039ef7e4",
+    "source_sha256": "8d7152b92debefff048053a1042794659b867f1ba6ae3c394b3125526554f8f6",
+    "response_references": 5000,
+    "distinct_responses": 1000,
+    "duplicate_prompt_groups": [],
+    "correct_counts": [
+      345,
+      531,
+      518,
+      726,
+      757
+    ]
+  },
+  "train_test_prompt_overlap": []
+}

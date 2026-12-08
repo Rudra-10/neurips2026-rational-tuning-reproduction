@@ -1,0 +1,29 @@
+Optimization terminated successfully.
+         Current function value: 0.636433
+         Iterations 4
+Optimization terminated successfully.
+         Current function value: 0.578571
+         Iterations 6
+
+  0%|          | 0/2 [00:00<?, ?it/s]<SOURCE_WORKSPACE>\.venv\Lib\site-packages\scipy\stats\_continuous_distns.py:817: RuntimeWarning: divide by zero encountered in scalar divide
+  fac = xbar * (1 - xbar) / data.var(ddof=0) - 1
+<SOURCE_WORKSPACE>\.venv\Lib\site-packages\scipy\stats\_continuous_distns.py:639: RuntimeWarning: invalid value encountered in scalar add
+  func = [s1 - n * (-psiab + sc.psi(a)),
+<SOURCE_WORKSPACE>\.venv\Lib\site-packages\scipy\stats\_continuous_distns.py:640: RuntimeWarning: invalid value encountered in scalar add
+  s2 - n * (-psiab + sc.psi(b))]
+Converged at iteration 27
+Converged at iteration 196
+
+ 50%|#####     | 1/2 [01:10<01:10, 70.02s/it]
+100%|##########| 2/2 [01:10<00:00, 35.01s/it]
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+100%|##########| 4/4 [00:00<00:00, 72.59it/s]
+
+Compiled modules for significant speedup can not be used!
+https://pymoo.org/installation.html#installation
+
+To disable this warning:
+from pymoo.config import Config
+Config.warnings['not_compiled'] = False
+
